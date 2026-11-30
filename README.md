@@ -93,10 +93,10 @@ Shared logic, such as working out hours from a time range or filling in a messag
 | Part | Choice | Why |
 |---|---|---|
 | Workflows | n8n | Visual, quick to build and change, with ready-made nodes for Telegram, forms, databases and schedules. |
-| Database | Azure SQL Database, through n8n's Microsoft SQL node | We already have Azure. |
+| Database | Aiven PostgreSQL, through n8n's Postgres node | Our lecturer chose Aiven. Tables: `docs/schema-postgres.sql`. |
 | Photos | Telegram keeps photos sent to the bot (we store the file ID). Photos uploaded through a web form go to cloud storage. | Avoids storing large files in the database. |
 | AI | Templates by default. Optional free-tier model through an n8n AI or HTTP Request node. | The school gives no AI credits, so nothing may depend on AI. |
-| Hosting | To decide: n8n Cloud, or n8n self-hosted on Azure. | The Telegram trigger needs n8n to be reachable on a public HTTPS address. |
+| Hosting | To decide: n8n Cloud, or n8n self-hosted. | The Telegram trigger needs n8n to be reachable on a public HTTPS address. |
 
 ## 7. Data
 
@@ -136,7 +136,7 @@ Week numbers are placeholders until we confirm the submission date.
 
 | Phase | Work | Weeks |
 |---|---|---|
-| 1. Set up | Agree this plan with our mentor. Set up n8n, the Telegram bot and the Azure SQL tables. Collect sample activities for all four areas. | 1 |
+| 1. Set up | Agree this plan with our mentor. Set up n8n, the Telegram bot and the Aiven PostgreSQL tables. Collect sample activities for all four areas. | 1 |
 | 2. Core bot | Sign-up, browse by area, contact organiser, log entry with photos. | 2–3 |
 | 3. Social and summary | Buddy matching, summary, reminders. | 4 |
 | 4. Web and compile | Forms and pages, compile reflection and LinkedIn post, admin import. | 5 |
@@ -169,7 +169,7 @@ If time runs short, phase 5 is described in the report as a future expansion and
 ## 11. Open decisions
 
 1. **Name.**
-2. **Hosting:** n8n Cloud or self-hosted on Azure.
+2. **Hosting:** n8n Cloud or self-hosted.
 3. **Award tracker in this round or later?**
 4. **Which award levels the tracker supports.** Our reference log sheet is for one level only.
 5. **Web sign-in:** how a student opens their own pages safely, for example a personal link sent by the bot.

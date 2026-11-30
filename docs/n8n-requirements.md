@@ -11,124 +11,46 @@ Everything the back end needs to do, for the teammate building it in n8n. The we
 
 ```
 Telegram bot  ─┐
-               ├─►  n8n workflows  ─►  Azure SQL Database
+               ├─►  n8n workflows  ─►  Aiven PostgreSQL
 Website (JS) ──┘    (webhooks, schedules)
 ```
 
 - n8n is the only thing that reads or writes the database.
 - The website calls n8n **Webhook** nodes and gets JSON back through **Respond to Webhook** nodes.
 - The bot uses the **Telegram Trigger** and **Telegram** nodes.
-- Use one n8n **credential** each for Azure SQL, the Telegram bot token and the email account. Never put secrets inside nodes.
-- **n8n must be reachable on a public HTTPS address** (n8n Cloud, or self-hosted on Azure). Telegram and the website both need it. Test this first.
+- Use one n8n **credential** each for the Aiven database, the Telegram bot token and the email account. Never put secrets inside nodes.
+- **n8n must be reachable on a public HTTPS address** (for example n8n Cloud, or self-hosted). Telegram and the website both need it. Test this first.
 
-## 2. Database (Azure SQL)
+## 2. Database (Aiven PostgreSQL)
 
-Create these tables before building workflows. All times are stored in UTC (`datetime2`); the website and bot show Singapore time.
+The database is a PostgreSQL service on Aiven. Only n8n connects to it; the website never does.
 
-```sql
-CREATE TABLE students (
-  id               INT IDENTITY PRIMARY KEY,
-  telegram_id      BIGINT NULL UNIQUE,          -- from Telegram; NULL if signed up by email only
-  telegram_username NVARCHAR(64) NULL,
-  name             NVARCHAR(120) NOT NULL,
-  email            NVARCHAR(200) NULL UNIQUE,
-  course           NVARCHAR(120) NULL,
-  interests        NVARCHAR(40) NULL,          -- area codes, e.g. 'SL,OA'
-  buddy_matching   BIT NOT NULL DEFAULT 0,     -- PDPA consent to be shown to others
-  reminders        NVARCHAR(400) NULL,         -- JSON: the Settings.reminders object (see api.md)
-  award_tracker    BIT NOT NULL DEFAULT 0,
-  created_at       DATETIME2 NOT NULL DEFAULT SYSUTCDATETIME()
-);
+**Set it up once:**
 
-CREATE TABLE activities (
-  id               INT IDENTITY PRIMARY KEY,
-  source_id        NVARCHAR(64) NOT NULL UNIQUE,  -- ID from the school portal; prevents duplicate imports
-  area             CHAR(2) NOT NULL CHECK (area IN ('SL','OA','HL','CL')),
-  title            NVARCHAR(200) NOT NULL,
-  organiser        NVARCHAR(200) NOT NULL,
-  location         NVARCHAR(200) NOT NULL,
-  starts_at        DATETIME2 NOT NULL,
-  ends_at          DATETIME2 NOT NULL,
-  spots_total      INT NOT NULL CHECK (spots_total > 0),
-  signup_closes_at DATETIME2 NOT NULL,
-  description      NVARCHAR(MAX) NULL,
-  photo_url        NVARCHAR(500) NULL,
-  contact_type     NVARCHAR(16) NOT NULL CHECK (contact_type IN ('email','whatsapp','telegram','website')),  -- website = the organiser's sign-up page
-  contact_value    NVARCHAR(200) NOT NULL,
-  is_sample        BIT NOT NULL DEFAULT 0,
-  created_at       DATETIME2 NOT NULL DEFAULT SYSUTCDATETIME()
-);
+1. In the Aiven console, wait until the service shows **Running**. On its **Overview** page, under **Connection information**, note the host, port, database (`defaultdb`), user (`avnadmin`) and password. SSL mode is `require`.
+2. Connect with a database app (DBeaver or pgAdmin, both free) using those details, with SSL set to **require**.
+3. Open [`schema-postgres.sql`](schema-postgres.sql) and run all of it. It creates every table below. Running it again is safe.
+4. In the service's settings, check **Allowed IP addresses**: your n8n server must be allowed to connect.
+5. Check what your Aiven plan does when the service is idle (free services can be switched off), so the database is running for the demo.
 
-CREATE TABLE signups (
-  id           INT IDENTITY PRIMARY KEY,
-  student_id   INT NOT NULL REFERENCES students(id),
-  activity_id  INT NOT NULL REFERENCES activities(id) ON DELETE CASCADE,
-  joined_at    DATETIME2 NOT NULL DEFAULT SYSUTCDATETIME(),
-  attended     BIT NULL,
-  CONSTRAINT uq_signup UNIQUE (student_id, activity_id)
-);
--- Leaving deletes the row. spotsTaken = COUNT(*) of signups for the activity.
+**Connect n8n:** add a **Postgres** credential with the same host, port, database, user and password, and turn **SSL** on (`require`). If n8n rejects Aiven's certificate, download the CA certificate from the Aiven Overview page and paste it into the credential, rather than turning SSL checks off. Then use **Postgres** nodes in the workflows, with query parameters (`$1`, `$2`) for anything a student typed, never text pasted into the SQL.
 
-CREATE TABLE buddy_requests (
-  id           INT IDENTITY PRIMARY KEY,
-  from_id      INT NOT NULL REFERENCES students(id),
-  to_id        INT NOT NULL REFERENCES students(id),
-  activity_id  INT NOT NULL REFERENCES activities(id) ON DELETE CASCADE,
-  status       NVARCHAR(10) NOT NULL DEFAULT 'pending' CHECK (status IN ('pending','accepted','declined')),
-  created_at   DATETIME2 NOT NULL DEFAULT SYSUTCDATETIME(),
-  CONSTRAINT uq_buddy UNIQUE (from_id, to_id, activity_id)
-);
+**Tables** (full definitions in `schema-postgres.sql`):
 
-CREATE TABLE journal_entries (
-  id           INT IDENTITY PRIMARY KEY,
-  student_id   INT NOT NULL REFERENCES students(id),
-  activity_id  INT NULL REFERENCES activities(id),
-  area         CHAR(2) NOT NULL CHECK (area IN ('SL','OA','HL','CL')),
-  entry_date   DATE NOT NULL,
-  start_time   TIME NULL,
-  end_time     TIME NULL,
-  hours        DECIMAL(4,1) NULL,             -- worked out from start/end, or typed in
-  text         NVARCHAR(MAX) NOT NULL,
-  source       NVARCHAR(10) NOT NULL DEFAULT 'web' CHECK (source IN ('web','telegram')),
-  created_at   DATETIME2 NOT NULL DEFAULT SYSUTCDATETIME()
-);
+| Table | What it holds |
+|---|---|
+| `students` | Name, email, Telegram ID and username, `buddy_matching` (off by default), `reminders` (JSON, the Settings object in `api.md`). |
+| `activities` | One row per activity. `id` is the website's activity id: the scraper's id (e.g. `volunteergovsg-b165cd2919`), so re-importing updates the row instead of adding a copy. `spots_total` defaults to 999 when a listing gives no limit. |
+| `signups` | Who joined what. Leaving deletes the row; `spotsTaken` = number of rows. |
+| `buddy_requests` | Buddy requests between two students for an activity. |
+| `journal_entries` | Date, start and end time, `did`, `learned`, area, title, and `source` (web or telegram). Hours are worked out from the times, not stored. |
+| `photos` | Journal photos: a storage link (website) or a Telegram file ID (bot). |
+| `reflections` | Compiled reflections and LinkedIn text (later page). |
+| `login_codes`, `link_tokens`, `sessions` | Sign-in: hashed codes and tokens only. `link_tokens.purpose` is `signin` (bot `/web`) or `link-telegram` (Profile). |
 
-CREATE TABLE photos (
-  id               INT IDENTITY PRIMARY KEY,
-  entry_id         INT NOT NULL REFERENCES journal_entries(id) ON DELETE CASCADE,
-  telegram_file_id NVARCHAR(200) NULL,       -- photo sent to the bot
-  storage_url      NVARCHAR(500) NULL,       -- photo uploaded on the website
-  caption          NVARCHAR(300) NULL
-);
+All times are stored as `timestamptz` (UTC); the website and bot show Singapore time. Journal dates and clock times are what the student typed, in Singapore time.
 
-CREATE TABLE reflections (
-  id            INT IDENTITY PRIMARY KEY,
-  student_id    INT NOT NULL REFERENCES students(id),
-  title         NVARCHAR(200) NOT NULL,
-  body          NVARCHAR(MAX) NOT NULL,
-  linkedin_text NVARCHAR(MAX) NULL,
-  updated_at    DATETIME2 NOT NULL DEFAULT SYSUTCDATETIME()
-);
-
--- Sign-in
-CREATE TABLE login_codes (                    -- email one-time codes
-  email       NVARCHAR(200) NOT NULL,
-  code_hash   NVARCHAR(100) NOT NULL,
-  expires_at  DATETIME2 NOT NULL,
-  attempts    INT NOT NULL DEFAULT 0
-);
-CREATE TABLE link_tokens (                    -- one-time links sent by the bot
-  token_hash  NVARCHAR(100) PRIMARY KEY,
-  student_id  INT NOT NULL REFERENCES students(id),
-  expires_at  DATETIME2 NOT NULL,
-  used        BIT NOT NULL DEFAULT 0
-);
-CREATE TABLE sessions (                       -- website sessions (the Bearer token)
-  token_hash  NVARCHAR(100) PRIMARY KEY,
-  student_id  INT NOT NULL REFERENCES students(id),
-  expires_at  DATETIME2 NOT NULL
-);
-```
+The end of `schema-postgres.sql` has ready-made queries for listing activities, joining without overbooking, importing scraped activities and adding up hours per area.
 
 **Later (award tracker add-on):** `area_goals` (student, area, goal, verifier name and email, approver, start and end dates, target hours, target months) and `leadership_projects` (student, where, when, purpose, preparation).
 
@@ -140,7 +62,7 @@ The request and response shapes are in [`api.md`](api.md). The rules behind them
 |---|---|---|
 | `GET /activities` | Must | Activities whose `ends_at` is in the future. `spotsTaken` = number of signups. If signed in: `joined` and `friendsGoing`. |
 | `GET /activities/:id` | Must | Same fields. 404 if it doesn't exist. |
-| `POST /activities/:id/join` | Must | Signed in only (401). 409 "Sign-up for this activity has closed." after `signup_closes_at`. 409 "Sorry, this activity just filled up." when full. Joining twice is not an error: return the activity. Do the count check and insert in **one SQL statement or transaction**, so two students can't take the last spot together. |
+| `POST /activities/:id/join` | Must | Signed in only (401). 409 "Sign-up for this activity has closed." after `signup_closes_at`. 409 "Sorry, this activity just filled up." when full. Joining twice is not an error: return the activity. Do the count check and insert in **one SQL statement or transaction**, so two students can't take the last spot together (the join query in `schema-postgres.sql` does this). |
 | `POST /activities/:id/leave` | Must | Deletes the signup. Leaving when not joined is not an error. |
 | `POST /auth/email/start` | Must | See section 5. Always answer `{ "sent": true }`, even for unknown emails, so nobody can test which emails exist. |
 | `POST /auth/email/verify` | Must | See section 5. |
@@ -161,7 +83,7 @@ The request and response shapes are in [`api.md`](api.md). The rules behind them
 
 | Endpoint | Priority | Rules |
 |---|---|---|
-| `GET /me/settings`, `PUT /me/settings` | Must | `buddy_matching` column plus the `reminders` JSON. `PUT` receives only what changed; return the full settings. `telegram` comes from `telegram_id` / `telegram_username` and can't be set here. |
+| `GET /me/settings`, `PUT /me/settings` | Must | `buddy_matching` column plus the `reminders` JSONB column. `PUT` receives only what changed; return the full settings. `telegram` comes from `telegram_id` / `telegram_username` and can't be set here. |
 | `POST /me/telegram/link` | Should | Make a one-time code (hashed in `link_tokens`, 15 minutes) and return `https://t.me/RPVolunteerBuddyDemoBot?start=<code>`. The bot's `/start <code>` handler saves the sender's Telegram ID and username on that student. |
 | `DELETE /me/telegram` | Should | Set `telegram_id` and `telegram_username` to NULL. |
 | `GET /me/export` | Must (PDPA) | Everything about the student as JSON: student row (no token hashes), settings, sign-ups, journal entries with photo links. |
@@ -174,7 +96,7 @@ The request and response shapes are in [`api.md`](api.md). The rules behind them
 | `GET /me/summary` | Should | Hours and number of activities per area for the signed-in student. |
 | `GET /me/journal`, `POST /me/journal`, `PUT/DELETE /me/journal/:id` | Should | Journal entries, with hours worked out from start and end time. |
 | `POST /me/journal/:id/photos` | Should | Photo upload from the website to cloud storage. |
-| `POST /admin/activities`, `POST /admin/import` | Should | Add one activity, or import a CSV. Re-importing updates rows with the same `source_id` instead of duplicating them. Some real listings don't state `spots_total`; when it is empty, store a default such as 999 (no stated limit) instead of skipping the row. |
+| `POST /admin/activities`, `POST /admin/import` | Should | Add one activity, or import a CSV. Re-importing updates rows with the same activity `id` instead of duplicating them (`ON CONFLICT (id) DO UPDATE`, see `schema-postgres.sql`). Some real listings don't state `spots_total`; when it is empty, store a default such as 999 (no stated limit) instead of skipping the row. |
 | Award tracker endpoints | Later | Goals, targets and log book data. |
 
 ## 4. Telegram bot

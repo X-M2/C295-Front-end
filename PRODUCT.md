@@ -8,7 +8,7 @@ web
 
 ## Stack
 
-Plain HTML, CSS and JavaScript, no build step (user's choice). The pages call the back end as an API: n8n workflows exposed as webhook endpoints, built by a teammate, backed by Azure SQL Database. Static hosting (for example GitHub Pages). The endpoint list and response shapes are agreed with the back-end teammate and are not decided yet.
+Plain HTML, CSS and JavaScript, no build step (user's choice). The pages call the back end as an API: n8n workflows exposed as webhook endpoints, built by a teammate, backed by an Aiven PostgreSQL database. Static hosting (for example GitHub Pages). The endpoint list and response shapes are agreed with the back-end teammate and are not decided yet.
 
 ## Users
 
