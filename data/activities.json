@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T07:51:40.175Z",
+  "generatedAt": "2026-12-02T22:01:19.688Z",
   "activities": [
     {
       "id": "nss-892021d424",
@@ -12,7 +12,7 @@
       "spotsTotal": 25,
       "spotsTaken": 0,
       "signupClosesAt": "2026-11-29T15:59:00.000Z",
-      "description": "Join guided walks at Woodlands Botanic Gardens to observe various resident butterflies and birds, including migratory species during the season.",
+      "description": "Join expert guides on a nature walk through Woodlands Botanic Gardens to observe various butterfly species and local or migratory birds in their natural habitat.",
       "photoUrl": null,
       "contact": {
         "type": "website",
@@ -34,7 +34,7 @@
       "spotsTotal": 15,
       "spotsTaken": 0,
       "signupClosesAt": "2026-11-29T15:59:00.000Z",
-      "description": "Explore the Pasir Ris Mangroves on a guided walk to discover local wildlife and learn about the importance of mangrove ecosystems for biodiversity.",
+      "description": "Join a guided walk through Pasir Ris Mangroves to discover local wildlife and learn about the vital role these habitats play in supporting biodiversity and protecting our coastlines.",
       "photoUrl": null,
       "contact": {
         "type": "website",
@@ -56,7 +56,7 @@
       "spotsTotal": 20,
       "spotsTaken": 0,
       "signupClosesAt": "2026-12-06T15:59:00.000Z",
-      "description": "Visit Kranji Marshes with experienced guides to observe diverse bird species, including resident raptors and winter visitors, from the park's hides.",
+      "description": "Join experienced guides from the Nature Society to explore Kranji Marshes. Observe various resident and migratory bird species while trekking through the park's scenic trails and hides.",
       "photoUrl": null,
       "contact": {
         "type": "website",
@@ -78,7 +78,7 @@
       "spotsTotal": 15,
       "spotsTaken": 0,
       "signupClosesAt": "2026-11-01T15:59:00.000Z",
-      "description": "Take a leisurely walk through Windsor Nature Park to spot native wildlife and learn about the role of secondary forests in Singapore's natural heritage.",
+      "description": "Join a guided walk through Windsor Nature Park to explore secondary forests, observe local wildlife, and learn about the importance of conserving Singapore's natural biodiversity and heritage.",
       "photoUrl": null,
       "contact": {
         "type": "website",
@@ -100,7 +100,7 @@
       "spotsTotal": 30,
       "spotsTaken": 0,
       "signupClosesAt": "2026-12-16T15:59:00.000Z",
-      "description": "Participate in a beach clean-up at Changi Beach to remove litter and assist with a marine-waste survey to help the environment.",
+      "description": "Join the Community Service Club to help clean up Changi Beach. You will collect litter and assist with a marine-waste survey to support environmental conservation efforts.",
       "photoUrl": null,
       "contact": {
         "type": "website",
@@ -122,7 +122,7 @@
       "spotsTotal": 20,
       "spotsTaken": 0,
       "signupClosesAt": "2026-12-20T15:59:00.000Z",
-      "description": "Discover the diverse birdlife at Tampines Eco Green, a park featuring grasslands and wetlands that attract various local and migratory bird species.",
+      "description": "Join this guided walk at Tampines Eco Green to explore diverse habitats and observe various bird species in their natural environment.",
       "photoUrl": null,
       "contact": {
         "type": "website",
@@ -144,7 +144,7 @@
       "spotsTotal": 30,
       "spotsTaken": 0,
       "signupClosesAt": "2027-01-08T15:59:00.000Z",
-      "description": "Explore the complexities of nature conservation in Singapore, focusing on how ecological connectivity and land-use trade-offs impact our shared natural spaces.",
+      "description": "Explore how Singapore balances nature and development. Learn about ecological connectivity and the complex decision-making processes involved in managing our green and blue spaces.",
       "photoUrl": null,
       "contact": {
         "type": "website",
