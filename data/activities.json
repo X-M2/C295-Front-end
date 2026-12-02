@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T07:40:38.609Z",
+  "generatedAt": "2026-12-02T07:51:40.175Z",
   "activities": [
     {
       "id": "nss-892021d424",
@@ -12,7 +12,7 @@
       "spotsTotal": 25,
       "spotsTaken": 0,
       "signupClosesAt": "2026-11-29T15:59:00.000Z",
-      "description": "Join expert guides on a nature walk through Woodlands Botanic Gardens to observe various butterfly species and local or migratory birds in their natural habitat.",
+      "description": "Join guided walks at Woodlands Botanic Gardens to observe various resident butterflies and birds, including migratory species during the season.",
       "photoUrl": null,
       "contact": {
         "type": "website",
@@ -34,7 +34,7 @@
       "spotsTotal": 15,
       "spotsTaken": 0,
       "signupClosesAt": "2026-11-29T15:59:00.000Z",
-      "description": "Join a guided walk through Pasir Ris Mangroves to discover local wildlife and learn about the vital role these habitats play in supporting biodiversity and protecting our coastlines.",
+      "description": "Explore the Pasir Ris Mangroves on a guided walk to discover local wildlife and learn about the importance of mangrove ecosystems for biodiversity.",
       "photoUrl": null,
       "contact": {
         "type": "website",
@@ -56,7 +56,7 @@
       "spotsTotal": 20,
       "spotsTaken": 0,
       "signupClosesAt": "2026-12-06T15:59:00.000Z",
-      "description": "Join experienced guides from the Nature Society to explore Kranji Marshes. Observe various resident and migratory bird species while trekking through the park's scenic trails and hides.",
+      "description": "Visit Kranji Marshes with experienced guides to observe diverse bird species, including resident raptors and winter visitors, from the park's hides.",
       "photoUrl": null,
       "contact": {
         "type": "website",
@@ -78,7 +78,7 @@
       "spotsTotal": 15,
       "spotsTaken": 0,
       "signupClosesAt": "2026-11-01T15:59:00.000Z",
-      "description": "Join a guided walk through Windsor Nature Park to explore secondary forests, observe local wildlife, and learn about the importance of conserving Singapore's natural biodiversity and heritage.",
+      "description": "Take a leisurely walk through Windsor Nature Park to spot native wildlife and learn about the role of secondary forests in Singapore's natural heritage.",
       "photoUrl": null,
       "contact": {
         "type": "website",
@@ -88,6 +88,28 @@
       "friendsGoing": [],
       "source": "nss",
       "externalUrl": "https://www.nss.org.sg/events/nature-walk-at-windsor-nature-park-4/"
+    },
+    {
+      "id": "rp-intake-d6b519267e",
+      "area": "SL",
+      "title": "Changi Beach Clean-up (Demo)",
+      "organiser": "RP Community Service Club",
+      "location": "Changi Beach Park, Carpark 7",
+      "startsAt": "2026-12-19T01:00:00.000Z",
+      "endsAt": "2026-12-19T04:00:00.000Z",
+      "spotsTotal": 30,
+      "spotsTaken": 0,
+      "signupClosesAt": "2026-12-16T15:59:00.000Z",
+      "description": "Participate in a beach clean-up at Changi Beach to remove litter and assist with a marine-waste survey to help the environment.",
+      "photoUrl": null,
+      "contact": {
+        "type": "website",
+        "value": "https://www.rp.edu.sg/"
+      },
+      "joined": false,
+      "friendsGoing": [],
+      "source": "rp-intake",
+      "externalUrl": "https://www.rp.edu.sg/"
     },
     {
       "id": "nss-06e70253e1",
@@ -100,7 +122,7 @@
       "spotsTotal": 20,
       "spotsTaken": 0,
       "signupClosesAt": "2026-12-20T15:59:00.000Z",
-      "description": "Join this guided walk at Tampines Eco Green to explore diverse habitats and observe various bird species in their natural environment.",
+      "description": "Discover the diverse birdlife at Tampines Eco Green, a park featuring grasslands and wetlands that attract various local and migratory bird species.",
       "photoUrl": null,
       "contact": {
         "type": "website",
@@ -122,7 +144,7 @@
       "spotsTotal": 30,
       "spotsTaken": 0,
       "signupClosesAt": "2027-01-08T15:59:00.000Z",
-      "description": "Explore how Singapore balances nature and development. Learn about ecological connectivity and the complex decision-making processes involved in managing our green and blue spaces.",
+      "description": "Explore the complexities of nature conservation in Singapore, focusing on how ecological connectivity and land-use trade-offs impact our shared natural spaces.",
       "photoUrl": null,
       "contact": {
         "type": "website",
