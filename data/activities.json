@@ -1,50 +1,6 @@
 {
-  "generatedAt": "2026-12-02T22:01:19.688Z",
+  "generatedAt": "2026-12-08T11:09:13.167Z",
   "activities": [
-    {
-      "id": "nss-892021d424",
-      "area": "OA",
-      "title": "Butterfly and Birdwatching Walk at Woodlands Botanic Gardens",
-      "organiser": "Nature Society (Singapore)",
-      "location": "Woodlands Botanic Garden, 134 Marsiling Rd, 730134, Singapore",
-      "startsAt": "2026-12-05T00:00:00.000Z",
-      "endsAt": "2026-12-05T02:00:00.000Z",
-      "spotsTotal": 25,
-      "spotsTaken": 0,
-      "signupClosesAt": "2026-11-29T15:59:00.000Z",
-      "description": "Join expert guides on a nature walk through Woodlands Botanic Gardens to observe various butterfly species and local or migratory birds in their natural habitat.",
-      "photoUrl": null,
-      "contact": {
-        "type": "website",
-        "value": "https://www.nss.org.sg/events/butterfly-and-birdwatching-walk-at-woodlands-botanic-gardens/"
-      },
-      "joined": false,
-      "friendsGoing": [],
-      "source": "nss",
-      "externalUrl": "https://www.nss.org.sg/events/butterfly-and-birdwatching-walk-at-woodlands-botanic-gardens/"
-    },
-    {
-      "id": "nss-dbf1b401bb",
-      "area": "OA",
-      "title": "Nature Walk at Pasir Ris Mangroves",
-      "organiser": "Nature Society (Singapore)",
-      "location": "Pasir Ris Park",
-      "startsAt": "2026-12-06T01:00:00.000Z",
-      "endsAt": "2026-12-06T04:00:00.000Z",
-      "spotsTotal": 15,
-      "spotsTaken": 0,
-      "signupClosesAt": "2026-11-29T15:59:00.000Z",
-      "description": "Join a guided walk through Pasir Ris Mangroves to discover local wildlife and learn about the vital role these habitats play in supporting biodiversity and protecting our coastlines.",
-      "photoUrl": null,
-      "contact": {
-        "type": "website",
-        "value": "https://www.nss.org.sg/events/nature-walk-at-pasir-ris-mangroves-3/"
-      },
-      "joined": false,
-      "friendsGoing": [],
-      "source": "nss",
-      "externalUrl": "https://www.nss.org.sg/events/nature-walk-at-pasir-ris-mangroves-3/"
-    },
     {
       "id": "nss-5fa053ec62",
       "area": "OA",
@@ -56,7 +12,7 @@
       "spotsTotal": 20,
       "spotsTaken": 0,
       "signupClosesAt": "2026-12-06T15:59:00.000Z",
-      "description": "Join experienced guides from the Nature Society to explore Kranji Marshes. Observe various resident and migratory bird species while trekking through the park's scenic trails and hides.",
+      "description": "Join experienced guides to explore Kranji Marshes and observe various resident and migratory bird species in their natural freshwater habitat.",
       "photoUrl": null,
       "contact": {
         "type": "website",
@@ -78,7 +34,7 @@
       "spotsTotal": 15,
       "spotsTaken": 0,
       "signupClosesAt": "2026-11-01T15:59:00.000Z",
-      "description": "Join a guided walk through Windsor Nature Park to explore secondary forests, observe local wildlife, and learn about the importance of conserving Singapore's natural biodiversity and heritage.",
+      "description": "Take a leisurely walk through Windsor Nature Park to discover secondary forest wildlife and learn about the importance of conserving Singapore's natural heritage.",
       "photoUrl": null,
       "contact": {
         "type": "website",
@@ -100,7 +56,7 @@
       "spotsTotal": 30,
       "spotsTaken": 0,
       "signupClosesAt": "2026-12-16T15:59:00.000Z",
-      "description": "Join the Community Service Club to help clean up Changi Beach. You will collect litter and assist with a marine-waste survey to support environmental conservation efforts.",
+      "description": "Participate in a beach clean-up at Changi Beach to remove litter and assist with a marine-waste survey to help the environment.",
       "photoUrl": null,
       "contact": {
         "type": "website",
@@ -122,7 +78,7 @@
       "spotsTotal": 20,
       "spotsTaken": 0,
       "signupClosesAt": "2026-12-20T15:59:00.000Z",
-      "description": "Join this guided walk at Tampines Eco Green to explore diverse habitats and observe various bird species in their natural environment.",
+      "description": "Explore the diverse habitats of Tampines Eco Green, including grasslands and wetlands, to spot various bird species and potential migrants.",
       "photoUrl": null,
       "contact": {
         "type": "website",
@@ -134,8 +90,30 @@
       "externalUrl": "https://www.nss.org.sg/events/birdwatching-walk-at-tampines-eco-green/"
     },
     {
-      "id": "nss-dafbcd3045",
+      "id": "nss-863bcaf8d0",
       "area": "OA",
+      "title": "Nature Walk at HortPark",
+      "organiser": "Nature Society (Singapore)",
+      "location": "HortPark, 33 Hyderabad Rd, Singapore 119578",
+      "startsAt": "2026-12-31T00:30:00.000Z",
+      "endsAt": "2026-12-31T02:30:00.000Z",
+      "spotsTotal": 15,
+      "spotsTaken": 0,
+      "signupClosesAt": "2026-12-27T15:59:00.000Z",
+      "description": "Join a walk through HortPark to discover urban biodiversity, including butterflies and sunbirds, while learning about the role of parks in a City in Nature.",
+      "photoUrl": null,
+      "contact": {
+        "type": "website",
+        "value": "https://www.nss.org.sg/events/nature-walk-at-hortpark-4/"
+      },
+      "joined": false,
+      "friendsGoing": [],
+      "source": "nss",
+      "externalUrl": "https://www.nss.org.sg/events/nature-walk-at-hortpark-4/"
+    },
+    {
+      "id": "nss-dafbcd3045",
+      "area": "CL",
       "title": "Seeds of Change: Contested Nature with 4D Mapping",
       "organiser": "Nature Society (Singapore)",
       "location": "JR Fitness, #02-14 Waterloo Centre",
@@ -144,7 +122,7 @@
       "spotsTotal": 30,
       "spotsTaken": 0,
       "signupClosesAt": "2027-01-08T15:59:00.000Z",
-      "description": "Explore how Singapore balances nature and development. Learn about ecological connectivity and the complex decision-making processes involved in managing our green and blue spaces.",
+      "description": "Engage in a discussion about Singapore's ecological connectivity, land use trade-offs, and our collective responsibility to care for the natural environment.",
       "photoUrl": null,
       "contact": {
         "type": "website",
