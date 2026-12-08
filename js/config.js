@@ -10,7 +10,7 @@ window.APP_CONFIG = {
   // Real activities scraped by the n8n workflow (committed daily to data/activities.json).
   // Set this to "" to go back to the made-up activities in js/sample-data.js.
   // Joining, sign-in and the Journal still use sample mode until the n8n API exists.
-  activitiesUrl: "data/activities.json",
+  activitiesUrl: "https://agenticflows.tokencraze.org/webhook/c295/activities",
 
   // The project's Telegram bot, without @.
   botUsername: "RPVolunteerBuddyDemoBot",
