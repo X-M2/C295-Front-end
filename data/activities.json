@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T22:00:50.419Z",
+  "generatedAt": "2026-12-10T22:00:35.544Z",
   "activities": [
     {
       "id": "nss-5fa053ec62",
@@ -12,7 +12,7 @@
       "spotsTotal": 20,
       "spotsTaken": 0,
       "signupClosesAt": "2026-12-06T15:59:00.000Z",
-      "description": "Join experienced guides to explore Kranji Marshes and observe various resident and migratory bird species in their natural habitat.",
+      "description": "Join experienced guides to explore Kranji Marshes and observe various resident and migratory bird species in their natural freshwater habitat.",
       "photoUrl": null,
       "contact": {
         "type": "website",
@@ -22,6 +22,28 @@
       "friendsGoing": [],
       "source": "nss",
       "externalUrl": "https://www.nss.org.sg/events/birdwatching-at-kranji-marshes-13/"
+    },
+    {
+      "id": "nss-cb85f3743a",
+      "area": "OA",
+      "title": "Nature Walk at Windsor Nature Park",
+      "organiser": "Nature Society (Singapore)",
+      "location": "Windsor Nature Park, 30 Venus Dr, Singapore 573858, Singapore",
+      "startsAt": "2026-12-15T00:30:00.000Z",
+      "endsAt": "2026-12-15T03:00:00.000Z",
+      "spotsTotal": 15,
+      "spotsTaken": 0,
+      "signupClosesAt": "2026-11-01T15:59:00.000Z",
+      "description": "Take a leisurely walk through Windsor Nature Park to discover secondary forest wildlife and learn about the importance of conserving Singapore's natural heritage.",
+      "photoUrl": null,
+      "contact": {
+        "type": "website",
+        "value": "https://www.nss.org.sg/events/nature-walk-at-windsor-nature-park-4/"
+      },
+      "joined": false,
+      "friendsGoing": [],
+      "source": "nss",
+      "externalUrl": "https://www.nss.org.sg/events/nature-walk-at-windsor-nature-park-4/"
     },
     {
       "id": "rp-intake-d6b519267e",
@@ -34,7 +56,7 @@
       "spotsTotal": 30,
       "spotsTaken": 0,
       "signupClosesAt": "2026-12-16T15:59:00.000Z",
-      "description": "Help protect the environment by clearing litter from Changi Beach and participating in a marine-waste survey.",
+      "description": "Participate in a beach clean-up at Changi Beach to remove litter and assist with a marine-waste survey to help the environment.",
       "photoUrl": null,
       "contact": {
         "type": "website",
@@ -56,7 +78,7 @@
       "spotsTotal": 20,
       "spotsTaken": 0,
       "signupClosesAt": "2026-12-20T15:59:00.000Z",
-      "description": "Explore the diverse habitats of Tampines Eco Green to spot various bird species and migrants during the migration season.",
+      "description": "Explore the diverse habitats of Tampines Eco Green, including grasslands and wetlands, to spot various bird species and potential migrants.",
       "photoUrl": null,
       "contact": {
         "type": "website",
@@ -78,7 +100,7 @@
       "spotsTotal": 15,
       "spotsTaken": 0,
       "signupClosesAt": "2026-12-27T15:59:00.000Z",
-      "description": "Take a leisurely walk through HortPark to discover local biodiversity and learn how urban green spaces support wildlife habitats.",
+      "description": "Join a walk through HortPark to discover urban biodiversity, including butterflies and sunbirds, while learning about the role of parks in a City in Nature.",
       "photoUrl": null,
       "contact": {
         "type": "website",
@@ -91,7 +113,7 @@
     },
     {
       "id": "nss-dafbcd3045",
-      "area": "OA",
+      "area": "CL",
       "title": "Seeds of Change: Contested Nature with 4D Mapping",
       "organiser": "Nature Society (Singapore)",
       "location": "JR Fitness, #02-14 Waterloo Centre",
@@ -100,7 +122,7 @@
       "spotsTotal": 30,
       "spotsTaken": 0,
       "signupClosesAt": "2027-01-08T15:59:00.000Z",
-      "description": "Learn about Singapore's ecological connectivity and the complex relationship between urban development and the preservation of green and blue spaces.",
+      "description": "Engage in a discussion about Singapore's ecological connectivity, land use trade-offs, and our collective responsibility to care for the natural environment.",
       "photoUrl": null,
       "contact": {
         "type": "website",
