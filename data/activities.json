@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T13:31:12.321Z",
+  "generatedAt": "2026-12-11T22:00:55.478Z",
   "activities": [
     {
       "id": "nss-5fa053ec62",
@@ -12,7 +12,7 @@
       "spotsTotal": 20,
       "spotsTaken": 0,
       "signupClosesAt": "2026-12-06T15:59:00.000Z",
-      "description": "Join experienced guides to observe various bird species and explore the freshwater marshes at Kranji Marshes Nature Park.",
+      "description": "Join guided birdwatching sessions at Kranji Marshes to observe various resident and migratory bird species in their natural freshwater habitat.",
       "photoUrl": null,
       "contact": {
         "type": "website",
@@ -34,7 +34,7 @@
       "spotsTotal": 15,
       "spotsTaken": 0,
       "signupClosesAt": "2026-11-01T15:59:00.000Z",
-      "description": "Take a leisurely walk through Windsor Nature Park to discover local wildlife and learn about the importance of forest conservation.",
+      "description": "Participate in a guided nature walk through Windsor Nature Park to explore secondary forests and learn about Singapore's native biodiversity and conservation efforts.",
       "photoUrl": null,
       "contact": {
         "type": "website",
@@ -44,50 +44,6 @@
       "friendsGoing": [],
       "source": "nss",
       "externalUrl": "https://www.nss.org.sg/events/nature-walk-at-windsor-nature-park-4/"
-    },
-    {
-      "id": "rp-intake-d6b519267e",
-      "area": "SL",
-      "title": "Changi Beach Clean-up (Demo)",
-      "organiser": "RP Community Service Club",
-      "location": "Changi Beach Park, Carpark 7",
-      "startsAt": "2026-12-19T01:00:00.000Z",
-      "endsAt": "2026-12-19T04:00:00.000Z",
-      "spotsTotal": 30,
-      "spotsTaken": 0,
-      "signupClosesAt": "2026-12-16T15:59:00.000Z",
-      "description": "Help clear litter from Changi Beach and participate in a marine-waste survey to support environmental conservation.",
-      "photoUrl": null,
-      "contact": {
-        "type": "website",
-        "value": "https://www.rp.edu.sg/"
-      },
-      "joined": false,
-      "friendsGoing": [],
-      "source": "rp-intake",
-      "externalUrl": "https://www.rp.edu.sg/"
-    },
-    {
-      "id": "volunteer-e7ac192264",
-      "area": "HL",
-      "title": "[E3] (HBB) ActiveSG Sports Fiesta: Play As One!",
-      "organiser": "Team Nila",
-      "location": "11 Bedok North Street 1 Heartbeat @ Bedok Singapore 469662",
-      "startsAt": "2026-12-23T06:00:00.000Z",
-      "endsAt": "2026-12-23T08:00:00.000Z",
-      "spotsTotal": 30,
-      "spotsTaken": 0,
-      "signupClosesAt": "2026-12-22T15:59:00.000Z",
-      "description": "Support a year-end sports celebration designed to encourage regular physical activity and participation in various sports programmes.",
-      "photoUrl": null,
-      "contact": {
-        "type": "website",
-        "value": "https://www.volunteer.gov.sg/volunteer/opportunity/details/?id=5f283b71-d9b0-f111-ac8c-027d80ecb760"
-      },
-      "joined": false,
-      "friendsGoing": [],
-      "source": "volunteer",
-      "externalUrl": "https://www.volunteer.gov.sg/volunteer/opportunity/details/?id=5f283b71-d9b0-f111-ac8c-027d80ecb760"
     },
     {
       "id": "volunteer-c5b2e9a780",
@@ -100,7 +56,7 @@
       "spotsTotal": 30,
       "spotsTaken": 0,
       "signupClosesAt": "2026-12-22T15:59:00.000Z",
-      "description": "Participate in a community sports fiesta aimed at promoting active lifestyles and continuous engagement in sports activities.",
+      "description": "Participate in a sports fiesta designed to encourage regular physical activity and continuous sports participation among community members.",
       "photoUrl": null,
       "contact": {
         "type": "website",
@@ -122,7 +78,7 @@
       "spotsTotal": 30,
       "spotsTaken": 0,
       "signupClosesAt": "2026-12-22T15:59:00.000Z",
-      "description": "Join a sports celebration event that encourages families to stay active through various sports interest groups and programmes.",
+      "description": "Join the sports fiesta to engage in various physical activities and promote a healthy, active lifestyle within the community.",
       "photoUrl": null,
       "contact": {
         "type": "website",
@@ -144,7 +100,7 @@
       "spotsTotal": 30,
       "spotsTaken": 0,
       "signupClosesAt": "2026-12-22T15:59:00.000Z",
-      "description": "Support a community sports fiesta that promotes physical well-being and encourages regular participation in sports for all ages.",
+      "description": "Take part in a community sports fiesta aimed at promoting regular exercise and active participation in various sports programmes.",
       "photoUrl": null,
       "contact": {
         "type": "website",
@@ -154,6 +110,28 @@
       "friendsGoing": [],
       "source": "volunteer",
       "externalUrl": "https://www.volunteer.gov.sg/volunteer/opportunity/details/?id=61dde5b0-76b2-f111-ac8c-027d80ecb760"
+    },
+    {
+      "id": "volunteer-e7ac192264",
+      "area": "HL",
+      "title": "[E3] (HBB) ActiveSG Sports Fiesta: Play As One!",
+      "organiser": "Team Nila",
+      "location": "11 Bedok North Street 1 Heartbeat @ Bedok Singapore 469662",
+      "startsAt": "2026-12-23T06:00:00.000Z",
+      "endsAt": "2026-12-23T08:00:00.000Z",
+      "spotsTotal": 30,
+      "spotsTaken": 0,
+      "signupClosesAt": "2026-12-22T15:59:00.000Z",
+      "description": "Engage in a year-end sports celebration that encourages families and individuals to maintain an active lifestyle through various sports activities.",
+      "photoUrl": null,
+      "contact": {
+        "type": "website",
+        "value": "https://www.volunteer.gov.sg/volunteer/opportunity/details/?id=5f283b71-d9b0-f111-ac8c-027d80ecb760"
+      },
+      "joined": false,
+      "friendsGoing": [],
+      "source": "volunteer",
+      "externalUrl": "https://www.volunteer.gov.sg/volunteer/opportunity/details/?id=5f283b71-d9b0-f111-ac8c-027d80ecb760"
     },
     {
       "id": "nss-06e70253e1",
@@ -166,7 +144,7 @@
       "spotsTotal": 20,
       "spotsTaken": 0,
       "signupClosesAt": "2026-12-20T15:59:00.000Z",
-      "description": "Explore the diverse habitats of Tampines Eco Green to spot various resident and migrant bird species.",
+      "description": "Explore the diverse habitats of Tampines Eco Green, including grasslands and wetlands, to spot various bird species and migrants.",
       "photoUrl": null,
       "contact": {
         "type": "website",
@@ -188,7 +166,7 @@
       "spotsTotal": 15,
       "spotsTaken": 0,
       "signupClosesAt": "2026-12-27T15:59:00.000Z",
-      "description": "Discover rich biodiversity and learn how urban green spaces support wildlife during a guided walk at HortPark.",
+      "description": "Join a guided walk at HortPark to discover urban biodiversity, including butterflies and birds, while learning about Singapore's City in Nature vision.",
       "photoUrl": null,
       "contact": {
         "type": "website",
@@ -210,7 +188,7 @@
       "spotsTotal": 30,
       "spotsTaken": 0,
       "signupClosesAt": "2026-12-30T15:59:00.000Z",
-      "description": "Help facilitate family games and carnival activities to foster community spirit and stronger family bonds during the countdown celebration.",
+      "description": "Help facilitate community bonding and family activities during the waterfront countdown celebration to usher in the new year.",
       "photoUrl": null,
       "contact": {
         "type": "website",
@@ -232,7 +210,7 @@
       "spotsTotal": 30,
       "spotsTaken": 0,
       "signupClosesAt": "2027-01-03T15:59:00.000Z",
-      "description": "Help persons with disabilities stay active and build friendships by acting as a befriender in a recreational badminton programme.",
+      "description": "Help persons with disabilities stay active and build social connections by acting as a befriender during recreational badminton sessions.",
       "photoUrl": null,
       "contact": {
         "type": "website",
@@ -254,7 +232,7 @@
       "spotsTotal": 30,
       "spotsTaken": 0,
       "signupClosesAt": "2027-01-04T15:59:00.000Z",
-      "description": "Assist persons with disabilities in a recreational badminton setting to encourage social interaction and continued sports participation.",
+      "description": "Act as a sports befriender for persons with disabilities, helping them enjoy recreational badminton and maintain an active social life.",
       "photoUrl": null,
       "contact": {
         "type": "website",
@@ -276,7 +254,7 @@
       "spotsTotal": 30,
       "spotsTaken": 0,
       "signupClosesAt": "2027-01-05T15:59:00.000Z",
-      "description": "Support persons with disabilities as a basketball befriender to encourage social interaction and physical activity.",
+      "description": "Support persons with disabilities as a basketball befriender, promoting an active lifestyle and social inclusion in a recreational sports setting.",
       "photoUrl": null,
       "contact": {
         "type": "website",
@@ -298,7 +276,7 @@
       "spotsTotal": 30,
       "spotsTaken": 0,
       "signupClosesAt": "2027-01-06T15:59:00.000Z",
-      "description": "Serve as a sports befriender to help persons with disabilities maintain an active lifestyle through recreational badminton.",
+      "description": "Serve as a sports befriender for persons with disabilities, helping them stay active and socialise through recreational badminton sessions.",
       "photoUrl": null,
       "contact": {
         "type": "website",
@@ -320,7 +298,7 @@
       "spotsTotal": 30,
       "spotsTaken": 0,
       "signupClosesAt": "2027-01-07T15:59:00.000Z",
-      "description": "Support persons with disabilities in playing badminton recreationally to promote social inclusion and physical activity.",
+      "description": "Support persons with disabilities in recreational badminton to encourage social interaction and provide opportunities for those who may otherwise be inactive.",
       "photoUrl": null,
       "contact": {
         "type": "website",
@@ -342,7 +320,7 @@
       "spotsTotal": 30,
       "spotsTaken": 0,
       "signupClosesAt": "2027-01-08T15:59:00.000Z",
-      "description": "Explore the complexities of ecological connectivity and the trade-offs involved in managing Singapore's green and blue spaces.",
+      "description": "Explore the complexities of nature conservation in Singapore, focusing on ecological connectivity and the importance of green spaces for wildlife and community identity.",
       "photoUrl": null,
       "contact": {
         "type": "website",
@@ -364,7 +342,7 @@
       "spotsTotal": 30,
       "spotsTaken": 0,
       "signupClosesAt": "2027-01-08T15:59:00.000Z",
-      "description": "Act as a basketball befriender for individuals with autism to promote social inclusion and an active lifestyle.",
+      "description": "Act as a befriender for persons with disabilities during recreational basketball sessions to encourage social interaction and physical well-being.",
       "photoUrl": null,
       "contact": {
         "type": "website",
@@ -386,7 +364,7 @@
       "spotsTotal": 30,
       "spotsTaken": 0,
       "signupClosesAt": "2027-01-09T15:59:00.000Z",
-      "description": "Join as a tennis befriender to support individuals with autism in staying active and socializing through sports.",
+      "description": "Join as a tennis befriender to help persons with disabilities enjoy recreational sports and foster social connections.",
       "photoUrl": null,
       "contact": {
         "type": "website",
@@ -408,7 +386,7 @@
       "spotsTotal": 30,
       "spotsTaken": 0,
       "signupClosesAt": "2027-01-11T15:59:00.000Z",
-      "description": "Support persons with disabilities in a recreational badminton programme to foster social inclusion and physical well-being.",
+      "description": "Support persons with disabilities in recreational badminton to promote physical health, social inclusion, and friendship-building in a safe environment.",
       "photoUrl": null,
       "contact": {
         "type": "website",
@@ -430,7 +408,7 @@
       "spotsTotal": 30,
       "spotsTaken": 0,
       "signupClosesAt": "2027-01-15T15:59:00.000Z",
-      "description": "Engage children and parents in meaningful play experiences while sharing the importance of early childhood development.",
+      "description": "Serve as a play pal to engage children and parents in meaningful play while sharing the importance of early childhood development.",
       "photoUrl": null,
       "contact": {
         "type": "website",
@@ -452,7 +430,7 @@
       "spotsTotal": 30,
       "spotsTaken": 0,
       "signupClosesAt": "2027-01-20T15:59:00.000Z",
-      "description": "Provide support and wheelchair assistance to patients with limited mobility, ensuring they reach their hospital appointments on time.",
+      "description": "Provide support to patients with limited mobility by guiding them to hospital appointments and offering wheelchair assistance to ensure timely care.",
       "photoUrl": null,
       "contact": {
         "type": "website",
@@ -474,7 +452,7 @@
       "spotsTotal": 30,
       "spotsTaken": 0,
       "signupClosesAt": "2027-01-20T15:59:00.000Z",
-      "description": "Guide patients with limited mobility to their appointments and offer a reassuring presence to improve their hospital experience.",
+      "description": "Volunteer as a medical chaperone to assist patients with mobility issues in navigating the hospital campus for their appointments.",
       "photoUrl": null,
       "contact": {
         "type": "website",
@@ -496,7 +474,7 @@
       "spotsTotal": 30,
       "spotsTaken": 0,
       "signupClosesAt": "2027-01-22T15:59:00.000Z",
-      "description": "Assist in managing event logistics, engaging families at activity stations, and ushering guests during a community playtime event.",
+      "description": "Assist as an event champion by managing registration, engaging families at activity stations, and providing support during community play events.",
       "photoUrl": null,
       "contact": {
         "type": "website",
@@ -518,7 +496,7 @@
       "spotsTotal": 30,
       "spotsTaken": 0,
       "signupClosesAt": "2027-01-30T15:59:00.000Z",
-      "description": "Gain practical gardening skills by assisting with landscape maintenance tasks like weeding, pruning, and planting at Pasir Ris Park.",
+      "description": "Gain practical gardening skills by assisting with landscape maintenance tasks like weeding, mulching, and planting at Pasir Ris Park.",
       "photoUrl": null,
       "contact": {
         "type": "website",
@@ -540,7 +518,7 @@
       "spotsTotal": 30,
       "spotsTaken": 0,
       "signupClosesAt": "2027-02-26T15:59:00.000Z",
-      "description": "Showcase your dance talents by performing various genres alongside the SPF Band to complement their musical productions.",
+      "description": "Perform as a dancer alongside the police band to support community engagement through various music and dance genres.",
       "photoUrl": null,
       "contact": {
         "type": "website",
@@ -562,7 +540,7 @@
       "spotsTotal": 30,
       "spotsTaken": 0,
       "signupClosesAt": "2027-02-26T15:59:00.000Z",
-      "description": "Engage audiences by serving as an actor or emcee to support the SPF Band's live performances and video productions.",
+      "description": "Join the SPF Band as an actor or emcee to help facilitate performances and engage audiences through your stage presence.",
       "photoUrl": null,
       "contact": {
         "type": "website",
@@ -584,7 +562,7 @@
       "spotsTotal": 30,
       "spotsTaken": 0,
       "signupClosesAt": "2027-03-30T15:59:00.000Z",
-      "description": "Develop engaging stories for an illustrated book series to educate preschoolers about policing work and crime prevention.",
+      "description": "Write engaging stories for an illustrated book series to help preschoolers learn about police work and crime prevention.",
       "photoUrl": null,
       "contact": {
         "type": "website",
@@ -606,7 +584,7 @@
       "spotsTotal": 30,
       "spotsTaken": 0,
       "signupClosesAt": "2027-04-29T15:59:00.000Z",
-      "description": "Provide essential technical support for the SPF Band by assisting with stage management, lighting, videography, or music editing.",
+      "description": "Provide technical support to the SPF Band by assisting with stage management, lighting, music editing, or videography for their productions.",
       "photoUrl": null,
       "contact": {
         "type": "website",
@@ -628,7 +606,7 @@
       "spotsTotal": 30,
       "spotsTaken": 0,
       "signupClosesAt": "2027-04-29T15:59:00.000Z",
-      "description": "Share your vocal talents by performing diverse musical genres as a soloist or group member with the SPF Band.",
+      "description": "Showcase your vocal talents by performing various musical genres alongside the SPF Band as a soloist or group member.",
       "photoUrl": null,
       "contact": {
         "type": "website",
