@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T22:00:35.544Z",
+  "generatedAt": "2026-12-11T13:31:12.321Z",
   "activities": [
     {
       "id": "nss-5fa053ec62",
@@ -12,7 +12,7 @@
       "spotsTotal": 20,
       "spotsTaken": 0,
       "signupClosesAt": "2026-12-06T15:59:00.000Z",
-      "description": "Join experienced guides to explore Kranji Marshes and observe various resident and migratory bird species in their natural freshwater habitat.",
+      "description": "Join experienced guides to observe various bird species and explore the freshwater marshes at Kranji Marshes Nature Park.",
       "photoUrl": null,
       "contact": {
         "type": "website",
@@ -34,7 +34,7 @@
       "spotsTotal": 15,
       "spotsTaken": 0,
       "signupClosesAt": "2026-11-01T15:59:00.000Z",
-      "description": "Take a leisurely walk through Windsor Nature Park to discover secondary forest wildlife and learn about the importance of conserving Singapore's natural heritage.",
+      "description": "Take a leisurely walk through Windsor Nature Park to discover local wildlife and learn about the importance of forest conservation.",
       "photoUrl": null,
       "contact": {
         "type": "website",
@@ -56,7 +56,7 @@
       "spotsTotal": 30,
       "spotsTaken": 0,
       "signupClosesAt": "2026-12-16T15:59:00.000Z",
-      "description": "Participate in a beach clean-up at Changi Beach to remove litter and assist with a marine-waste survey to help the environment.",
+      "description": "Help clear litter from Changi Beach and participate in a marine-waste survey to support environmental conservation.",
       "photoUrl": null,
       "contact": {
         "type": "website",
@@ -66,6 +66,94 @@
       "friendsGoing": [],
       "source": "rp-intake",
       "externalUrl": "https://www.rp.edu.sg/"
+    },
+    {
+      "id": "volunteer-e7ac192264",
+      "area": "HL",
+      "title": "[E3] (HBB) ActiveSG Sports Fiesta: Play As One!",
+      "organiser": "Team Nila",
+      "location": "11 Bedok North Street 1 Heartbeat @ Bedok Singapore 469662",
+      "startsAt": "2026-12-23T06:00:00.000Z",
+      "endsAt": "2026-12-23T08:00:00.000Z",
+      "spotsTotal": 30,
+      "spotsTaken": 0,
+      "signupClosesAt": "2026-12-22T15:59:00.000Z",
+      "description": "Support a year-end sports celebration designed to encourage regular physical activity and participation in various sports programmes.",
+      "photoUrl": null,
+      "contact": {
+        "type": "website",
+        "value": "https://www.volunteer.gov.sg/volunteer/opportunity/details/?id=5f283b71-d9b0-f111-ac8c-027d80ecb760"
+      },
+      "joined": false,
+      "friendsGoing": [],
+      "source": "volunteer",
+      "externalUrl": "https://www.volunteer.gov.sg/volunteer/opportunity/details/?id=5f283b71-d9b0-f111-ac8c-027d80ecb760"
+    },
+    {
+      "id": "volunteer-c5b2e9a780",
+      "area": "HL",
+      "title": "[N3] (New) (YCK) ActiveSG Sports Fiesta: Play As One!",
+      "organiser": "Team Nila",
+      "location": "214 Ang Mo Kio Avenue 9 Yio Chu Kang Sports Hall Singapore 569780",
+      "startsAt": "2026-12-23T06:00:00.000Z",
+      "endsAt": "2026-12-23T08:00:00.000Z",
+      "spotsTotal": 30,
+      "spotsTaken": 0,
+      "signupClosesAt": "2026-12-22T15:59:00.000Z",
+      "description": "Participate in a community sports fiesta aimed at promoting active lifestyles and continuous engagement in sports activities.",
+      "photoUrl": null,
+      "contact": {
+        "type": "website",
+        "value": "https://www.volunteer.gov.sg/volunteer/opportunity/details/?id=1491ae20-e4e7-f111-ac90-027d80ecb760"
+      },
+      "joined": false,
+      "friendsGoing": [],
+      "source": "volunteer",
+      "externalUrl": "https://www.volunteer.gov.sg/volunteer/opportunity/details/?id=1491ae20-e4e7-f111-ac90-027d80ecb760"
+    },
+    {
+      "id": "volunteer-6c642a2edb",
+      "area": "HL",
+      "title": "[NE3] (Punggol) ActiveSG Sports Fiesta: Play As One!",
+      "organiser": "Team Nila",
+      "location": "11 Sentul Crescent Punggol Sports Centre Singapore 828656",
+      "startsAt": "2026-12-23T06:00:00.000Z",
+      "endsAt": "2026-12-23T08:00:00.000Z",
+      "spotsTotal": 30,
+      "spotsTaken": 0,
+      "signupClosesAt": "2026-12-22T15:59:00.000Z",
+      "description": "Join a sports celebration event that encourages families to stay active through various sports interest groups and programmes.",
+      "photoUrl": null,
+      "contact": {
+        "type": "website",
+        "value": "https://www.volunteer.gov.sg/volunteer/opportunity/details/?id=0370e710-9fb8-f111-ac8c-027d80ecb760"
+      },
+      "joined": false,
+      "friendsGoing": [],
+      "source": "volunteer",
+      "externalUrl": "https://www.volunteer.gov.sg/volunteer/opportunity/details/?id=0370e710-9fb8-f111-ac8c-027d80ecb760"
+    },
+    {
+      "id": "volunteer-3cf76a7a7c",
+      "area": "HL",
+      "title": "[W3] (Jurong West) ActiveSG Sports Fiesta: Play As One!",
+      "organiser": "Team Nila",
+      "location": "20 Jurong West Street 93 Jurong West Sports & Recreation Centre Singapore 648965",
+      "startsAt": "2026-12-23T06:00:00.000Z",
+      "endsAt": "2026-12-23T08:00:00.000Z",
+      "spotsTotal": 30,
+      "spotsTaken": 0,
+      "signupClosesAt": "2026-12-22T15:59:00.000Z",
+      "description": "Support a community sports fiesta that promotes physical well-being and encourages regular participation in sports for all ages.",
+      "photoUrl": null,
+      "contact": {
+        "type": "website",
+        "value": "https://www.volunteer.gov.sg/volunteer/opportunity/details/?id=61dde5b0-76b2-f111-ac8c-027d80ecb760"
+      },
+      "joined": false,
+      "friendsGoing": [],
+      "source": "volunteer",
+      "externalUrl": "https://www.volunteer.gov.sg/volunteer/opportunity/details/?id=61dde5b0-76b2-f111-ac8c-027d80ecb760"
     },
     {
       "id": "nss-06e70253e1",
@@ -78,7 +166,7 @@
       "spotsTotal": 20,
       "spotsTaken": 0,
       "signupClosesAt": "2026-12-20T15:59:00.000Z",
-      "description": "Explore the diverse habitats of Tampines Eco Green, including grasslands and wetlands, to spot various bird species and potential migrants.",
+      "description": "Explore the diverse habitats of Tampines Eco Green to spot various resident and migrant bird species.",
       "photoUrl": null,
       "contact": {
         "type": "website",
@@ -100,7 +188,7 @@
       "spotsTotal": 15,
       "spotsTaken": 0,
       "signupClosesAt": "2026-12-27T15:59:00.000Z",
-      "description": "Join a walk through HortPark to discover urban biodiversity, including butterflies and sunbirds, while learning about the role of parks in a City in Nature.",
+      "description": "Discover rich biodiversity and learn how urban green spaces support wildlife during a guided walk at HortPark.",
       "photoUrl": null,
       "contact": {
         "type": "website",
@@ -112,8 +200,140 @@
       "externalUrl": "https://www.nss.org.sg/events/nature-walk-at-hortpark-4/"
     },
     {
-      "id": "nss-dafbcd3045",
+      "id": "volunteer-ecfdc41008",
       "area": "CL",
+      "title": "[Woodlands] Woodlands Waterfront Countdown 2027",
+      "organiser": "Families for Life",
+      "location": "- Admiralty Road West - Singapore 759956 Woodlands Waterfront Park",
+      "startsAt": "2026-12-31T12:00:00.000Z",
+      "endsAt": "2026-12-31T16:30:00.000Z",
+      "spotsTotal": 30,
+      "spotsTaken": 0,
+      "signupClosesAt": "2026-12-30T15:59:00.000Z",
+      "description": "Help facilitate family games and carnival activities to foster community spirit and stronger family bonds during the countdown celebration.",
+      "photoUrl": null,
+      "contact": {
+        "type": "website",
+        "value": "https://www.volunteer.gov.sg/volunteer/opportunity/details/?id=d50eb056-b3ce-f111-ac8e-027d80ecb760"
+      },
+      "joined": false,
+      "friendsGoing": [],
+      "source": "volunteer",
+      "externalUrl": "https://www.volunteer.gov.sg/volunteer/opportunity/details/?id=d50eb056-b3ce-f111-ac8e-027d80ecb760"
+    },
+    {
+      "id": "volunteer-5f7b760e58",
+      "area": "SL",
+      "title": "[W4] Play-Ability Badminton SUNDAC CCK (Q1 Jan – Mar 2027)",
+      "organiser": "Team Nila",
+      "location": "Multiple Locations",
+      "startsAt": "2027-01-04T01:45:00.000Z",
+      "endsAt": "2027-01-04T03:15:00.000Z",
+      "spotsTotal": 30,
+      "spotsTaken": 0,
+      "signupClosesAt": "2027-01-03T15:59:00.000Z",
+      "description": "Help persons with disabilities stay active and build friendships by acting as a befriender in a recreational badminton programme.",
+      "photoUrl": null,
+      "contact": {
+        "type": "website",
+        "value": "https://www.volunteer.gov.sg/volunteer/opportunity/details/?id=931dfc62-21ee-f111-ac92-027d80ecb760"
+      },
+      "joined": false,
+      "friendsGoing": [],
+      "source": "volunteer",
+      "externalUrl": "https://www.volunteer.gov.sg/volunteer/opportunity/details/?id=931dfc62-21ee-f111-ac92-027d80ecb760"
+    },
+    {
+      "id": "volunteer-a97d8f2499",
+      "area": "SL",
+      "title": "[C4] Play-ability - Badminton (SPD) [Jan - Mar] 2027",
+      "organiser": "Team Nila",
+      "location": "Multiple Locations",
+      "startsAt": "2027-01-05T02:15:00.000Z",
+      "endsAt": "2027-01-05T05:30:00.000Z",
+      "spotsTotal": 30,
+      "spotsTaken": 0,
+      "signupClosesAt": "2027-01-04T15:59:00.000Z",
+      "description": "Assist persons with disabilities in a recreational badminton setting to encourage social interaction and continued sports participation.",
+      "photoUrl": null,
+      "contact": {
+        "type": "website",
+        "value": "https://www.volunteer.gov.sg/volunteer/opportunity/details/?id=d540643c-32ed-f111-ac92-027d80ecb760"
+      },
+      "joined": false,
+      "friendsGoing": [],
+      "source": "volunteer",
+      "externalUrl": "https://www.volunteer.gov.sg/volunteer/opportunity/details/?id=d540643c-32ed-f111-ac92-027d80ecb760"
+    },
+    {
+      "id": "volunteer-8a04b54cc7",
+      "area": "SL",
+      "title": "[E4] Play-Ability Basketball (APSN Alumni) (Jan - Mar 2027)",
+      "organiser": "Team Nila",
+      "location": "3 Bedok North Street 2 ActiveSG Sport Park @ Bedok North Singapore 469643",
+      "startsAt": "2027-01-06T10:15:00.000Z",
+      "endsAt": "2027-01-06T12:15:00.000Z",
+      "spotsTotal": 30,
+      "spotsTaken": 0,
+      "signupClosesAt": "2027-01-05T15:59:00.000Z",
+      "description": "Support persons with disabilities as a basketball befriender to encourage social interaction and physical activity.",
+      "photoUrl": null,
+      "contact": {
+        "type": "website",
+        "value": "https://www.volunteer.gov.sg/volunteer/opportunity/details/?id=5fd70aac-a8f4-f111-ac92-027d80ecb760"
+      },
+      "joined": false,
+      "friendsGoing": [],
+      "source": "volunteer",
+      "externalUrl": "https://www.volunteer.gov.sg/volunteer/opportunity/details/?id=5fd70aac-a8f4-f111-ac92-027d80ecb760"
+    },
+    {
+      "id": "volunteer-d88c00c9d0",
+      "area": "SL",
+      "title": "[E4] Play-Ability Badminton (THK) (Jan - Mar 2027)",
+      "organiser": "Team Nila",
+      "location": "11 Bedok North Street 1 Heartbeat@Bedok Singapore 469662 Sports Hall - Level 4 (Courts 1 to 3)",
+      "startsAt": "2027-01-07T01:45:00.000Z",
+      "endsAt": "2027-01-07T03:15:00.000Z",
+      "spotsTotal": 30,
+      "spotsTaken": 0,
+      "signupClosesAt": "2027-01-06T15:59:00.000Z",
+      "description": "Serve as a sports befriender to help persons with disabilities maintain an active lifestyle through recreational badminton.",
+      "photoUrl": null,
+      "contact": {
+        "type": "website",
+        "value": "https://www.volunteer.gov.sg/volunteer/opportunity/details/?id=91943ecd-a9f4-f111-ac92-027d80ecb760"
+      },
+      "joined": false,
+      "friendsGoing": [],
+      "source": "volunteer",
+      "externalUrl": "https://www.volunteer.gov.sg/volunteer/opportunity/details/?id=91943ecd-a9f4-f111-ac92-027d80ecb760"
+    },
+    {
+      "id": "volunteer-bcdcf5bd11",
+      "area": "SL",
+      "title": "[C4] Play-ability - Badminton (SPD Centre) [Jan - Mar] 2027",
+      "organiser": "Team Nila",
+      "location": "2 Peng Nguan Street Spd Ability Centre Singapore 168955",
+      "startsAt": "2027-01-08T01:45:00.000Z",
+      "endsAt": "2027-01-08T03:15:00.000Z",
+      "spotsTotal": 30,
+      "spotsTaken": 0,
+      "signupClosesAt": "2027-01-07T15:59:00.000Z",
+      "description": "Support persons with disabilities in playing badminton recreationally to promote social inclusion and physical activity.",
+      "photoUrl": null,
+      "contact": {
+        "type": "website",
+        "value": "https://www.volunteer.gov.sg/volunteer/opportunity/details/?id=67c6e5f3-2aed-f111-ac92-027d80ecb760"
+      },
+      "joined": false,
+      "friendsGoing": [],
+      "source": "volunteer",
+      "externalUrl": "https://www.volunteer.gov.sg/volunteer/opportunity/details/?id=67c6e5f3-2aed-f111-ac92-027d80ecb760"
+    },
+    {
+      "id": "nss-dafbcd3045",
+      "area": "OA",
       "title": "Seeds of Change: Contested Nature with 4D Mapping",
       "organiser": "Nature Society (Singapore)",
       "location": "JR Fitness, #02-14 Waterloo Centre",
@@ -122,7 +342,7 @@
       "spotsTotal": 30,
       "spotsTaken": 0,
       "signupClosesAt": "2027-01-08T15:59:00.000Z",
-      "description": "Engage in a discussion about Singapore's ecological connectivity, land use trade-offs, and our collective responsibility to care for the natural environment.",
+      "description": "Explore the complexities of ecological connectivity and the trade-offs involved in managing Singapore's green and blue spaces.",
       "photoUrl": null,
       "contact": {
         "type": "website",
@@ -132,6 +352,292 @@
       "friendsGoing": [],
       "source": "nss",
       "externalUrl": "https://www.nss.org.sg/events/seeds-of-change-contested-nature-with-4d-mapping/"
+    },
+    {
+      "id": "volunteer-b2b48c0b7e",
+      "area": "SL",
+      "title": "[E4] Play-Ability Basketball (ASD) (Jan - Mar 2027)",
+      "organiser": "Team Nila",
+      "location": "Multiple Locations",
+      "startsAt": "2027-01-09T06:45:00.000Z",
+      "endsAt": "2027-01-09T10:15:00.000Z",
+      "spotsTotal": 30,
+      "spotsTaken": 0,
+      "signupClosesAt": "2027-01-08T15:59:00.000Z",
+      "description": "Act as a basketball befriender for individuals with autism to promote social inclusion and an active lifestyle.",
+      "photoUrl": null,
+      "contact": {
+        "type": "website",
+        "value": "https://www.volunteer.gov.sg/volunteer/opportunity/details/?id=170beadb-a6f4-f111-ac92-027d80ecb760"
+      },
+      "joined": false,
+      "friendsGoing": [],
+      "source": "volunteer",
+      "externalUrl": "https://www.volunteer.gov.sg/volunteer/opportunity/details/?id=170beadb-a6f4-f111-ac92-027d80ecb760"
+    },
+    {
+      "id": "volunteer-c0ba6df9b8",
+      "area": "SL",
+      "title": "[E4] Play-Ability Tennis (ASD) (Jan - Mar 2027)",
+      "organiser": "Team Nila",
+      "location": "11 Bedok North Street 1 Heartbeat @ Bedok Singapore 469662 Tennis Centre (Level 7) - Court 5 & 6",
+      "startsAt": "2027-01-10T07:45:00.000Z",
+      "endsAt": "2027-01-10T10:15:00.000Z",
+      "spotsTotal": 30,
+      "spotsTaken": 0,
+      "signupClosesAt": "2027-01-09T15:59:00.000Z",
+      "description": "Join as a tennis befriender to support individuals with autism in staying active and socializing through sports.",
+      "photoUrl": null,
+      "contact": {
+        "type": "website",
+        "value": "https://www.volunteer.gov.sg/volunteer/opportunity/details/?id=bbc6a47c-3cf4-f111-ac92-027d80ecb760"
+      },
+      "joined": false,
+      "friendsGoing": [],
+      "source": "volunteer",
+      "externalUrl": "https://www.volunteer.gov.sg/volunteer/opportunity/details/?id=bbc6a47c-3cf4-f111-ac92-027d80ecb760"
+    },
+    {
+      "id": "volunteer-99166bde23",
+      "area": "SL",
+      "title": "[W4] Play-Ability Badminton ESH Jurong (Q1 Jan – Mar 2027)",
+      "organiser": "Team Nila",
+      "location": "20 Jurong West Street 93 Jurong West Sport Hall Singapore 648965",
+      "startsAt": "2027-01-12T01:45:00.000Z",
+      "endsAt": "2027-01-12T03:15:00.000Z",
+      "spotsTotal": 30,
+      "spotsTaken": 0,
+      "signupClosesAt": "2027-01-11T15:59:00.000Z",
+      "description": "Support persons with disabilities in a recreational badminton programme to foster social inclusion and physical well-being.",
+      "photoUrl": null,
+      "contact": {
+        "type": "website",
+        "value": "https://www.volunteer.gov.sg/volunteer/opportunity/details/?id=ace27289-27ee-f111-ac92-027d80ecb760"
+      },
+      "joined": false,
+      "friendsGoing": [],
+      "source": "volunteer",
+      "externalUrl": "https://www.volunteer.gov.sg/volunteer/opportunity/details/?id=ace27289-27ee-f111-ac92-027d80ecb760"
+    },
+    {
+      "id": "volunteer-9a6817fe0c",
+      "area": "CL",
+      "title": "PlayDate @ Yishun",
+      "organiser": "KidSTART Singapore Ltd",
+      "location": "30 Yishun Street 81 Nee Soon South CC Singapore 768455 Multi Purpose Hall",
+      "startsAt": "2027-01-16T01:30:00.000Z",
+      "endsAt": "2027-01-16T08:00:00.000Z",
+      "spotsTotal": 30,
+      "spotsTaken": 0,
+      "signupClosesAt": "2027-01-15T15:59:00.000Z",
+      "description": "Engage children and parents in meaningful play experiences while sharing the importance of early childhood development.",
+      "photoUrl": null,
+      "contact": {
+        "type": "website",
+        "value": "https://www.volunteer.gov.sg/volunteer/opportunity/details/?id=ff387b88-54ed-f111-ac92-027d80ecb760"
+      },
+      "joined": false,
+      "friendsGoing": [],
+      "source": "volunteer",
+      "externalUrl": "https://www.volunteer.gov.sg/volunteer/opportunity/details/?id=ff387b88-54ed-f111-ac92-027d80ecb760"
+    },
+    {
+      "id": "volunteer-07d6e5d4bc",
+      "area": "SL",
+      "title": "[R18] Medical Chaperone (18 Mar - 9 Apr)",
+      "organiser": "Singapore General Hospital",
+      "location": "Multiple Locations",
+      "startsAt": "2027-01-21T06:00:00.000Z",
+      "endsAt": "2027-01-21T10:00:00.000Z",
+      "spotsTotal": 30,
+      "spotsTaken": 0,
+      "signupClosesAt": "2027-01-20T15:59:00.000Z",
+      "description": "Provide support and wheelchair assistance to patients with limited mobility, ensuring they reach their hospital appointments on time.",
+      "photoUrl": null,
+      "contact": {
+        "type": "website",
+        "value": "https://www.volunteer.gov.sg/volunteer/opportunity/details/?id=9ebbe3d9-85ef-f111-ac92-027d80ecb760"
+      },
+      "joined": false,
+      "friendsGoing": [],
+      "source": "volunteer",
+      "externalUrl": "https://www.volunteer.gov.sg/volunteer/opportunity/details/?id=9ebbe3d9-85ef-f111-ac92-027d80ecb760"
+    },
+    {
+      "id": "volunteer-c4802f45cd",
+      "area": "SL",
+      "title": "[R17] Medical Chaperone (18 Feb - 12 Mar)",
+      "organiser": "Singapore General Hospital",
+      "location": "Multiple Locations",
+      "startsAt": "2027-01-21T06:00:00.000Z",
+      "endsAt": "2027-01-21T10:00:00.000Z",
+      "spotsTotal": 30,
+      "spotsTaken": 0,
+      "signupClosesAt": "2027-01-20T15:59:00.000Z",
+      "description": "Guide patients with limited mobility to their appointments and offer a reassuring presence to improve their hospital experience.",
+      "photoUrl": null,
+      "contact": {
+        "type": "website",
+        "value": "https://www.volunteer.gov.sg/volunteer/opportunity/details/?id=1cdca9e2-83ef-f111-ac92-027d80ecb760"
+      },
+      "joined": false,
+      "friendsGoing": [],
+      "source": "volunteer",
+      "externalUrl": "https://www.volunteer.gov.sg/volunteer/opportunity/details/?id=1cdca9e2-83ef-f111-ac92-027d80ecb760"
+    },
+    {
+      "id": "volunteer-0efdd6ed12",
+      "area": "CL",
+      "title": "Event Champ for PowerUP Playtime (Jan 2027)",
+      "organiser": "KidSTART Singapore Ltd",
+      "location": "2 Yishun Walk HomeTeam NS Khatib Singapore 767944",
+      "startsAt": "2027-01-23T03:30:00.000Z",
+      "endsAt": "2027-01-23T10:30:00.000Z",
+      "spotsTotal": 30,
+      "spotsTaken": 0,
+      "signupClosesAt": "2027-01-22T15:59:00.000Z",
+      "description": "Assist in managing event logistics, engaging families at activity stations, and ushering guests during a community playtime event.",
+      "photoUrl": null,
+      "contact": {
+        "type": "website",
+        "value": "https://www.volunteer.gov.sg/volunteer/opportunity/details/?id=ab230410-73f3-f111-ac92-027d80ecb760"
+      },
+      "joined": false,
+      "friendsGoing": [],
+      "source": "volunteer",
+      "externalUrl": "https://www.volunteer.gov.sg/volunteer/opportunity/details/?id=ab230410-73f3-f111-ac92-027d80ecb760"
+    },
+    {
+      "id": "volunteer-331d3aa0b6",
+      "area": "SL",
+      "title": "Horticulture Maintenance @ Pasir Ris Park 2026_Copy",
+      "organiser": "National Parks Board",
+      "location": "159T Jalan Loyang Besar Pasir Ris Park Singapore 506927",
+      "startsAt": "2027-01-31T01:00:00.000Z",
+      "endsAt": "2027-01-31T03:00:00.000Z",
+      "spotsTotal": 30,
+      "spotsTaken": 0,
+      "signupClosesAt": "2027-01-30T15:59:00.000Z",
+      "description": "Gain practical gardening skills by assisting with landscape maintenance tasks like weeding, pruning, and planting at Pasir Ris Park.",
+      "photoUrl": null,
+      "contact": {
+        "type": "website",
+        "value": "https://www.volunteer.gov.sg/volunteer/opportunity/details/?id=054d47c8-75f4-f111-ac92-027d80ecb760"
+      },
+      "joined": false,
+      "friendsGoing": [],
+      "source": "volunteer",
+      "externalUrl": "https://www.volunteer.gov.sg/volunteer/opportunity/details/?id=054d47c8-75f4-f111-ac92-027d80ecb760"
+    },
+    {
+      "id": "volunteer-d8519f559d",
+      "area": "CL",
+      "title": "SPF Band Performer (Dancer)",
+      "organiser": "Episodic Volunteering Programme",
+      "location": "501 Old Choa Chu Kang Road #01-44 Police Training Command c/o Home Team Academy Singapore 698928 Blk 8",
+      "startsAt": "2027-02-27T00:00:00.000Z",
+      "endsAt": "2027-02-27T10:00:00.000Z",
+      "spotsTotal": 30,
+      "spotsTaken": 0,
+      "signupClosesAt": "2027-02-26T15:59:00.000Z",
+      "description": "Showcase your dance talents by performing various genres alongside the SPF Band to complement their musical productions.",
+      "photoUrl": null,
+      "contact": {
+        "type": "website",
+        "value": "https://www.volunteer.gov.sg/volunteer/opportunity/details/?id=c60adef3-562d-ef11-ac66-0aec74081c56"
+      },
+      "joined": false,
+      "friendsGoing": [],
+      "source": "volunteer",
+      "externalUrl": "https://www.volunteer.gov.sg/volunteer/opportunity/details/?id=c60adef3-562d-ef11-ac66-0aec74081c56"
+    },
+    {
+      "id": "volunteer-285077a142",
+      "area": "CL",
+      "title": "SPF Band Performer (Actor / Emcee)",
+      "organiser": "Episodic Volunteering Programme",
+      "location": "501 Old Choa Chu Kang Road #01-44 Police Training Command c/o Home Team Academy Singapore 698928 Blk 8",
+      "startsAt": "2027-02-27T00:00:00.000Z",
+      "endsAt": "2027-02-27T10:00:00.000Z",
+      "spotsTotal": 30,
+      "spotsTaken": 0,
+      "signupClosesAt": "2027-02-26T15:59:00.000Z",
+      "description": "Engage audiences by serving as an actor or emcee to support the SPF Band's live performances and video productions.",
+      "photoUrl": null,
+      "contact": {
+        "type": "website",
+        "value": "https://www.volunteer.gov.sg/volunteer/opportunity/details/?id=677832c7-552d-ef11-ac63-027d80ecb760"
+      },
+      "joined": false,
+      "friendsGoing": [],
+      "source": "volunteer",
+      "externalUrl": "https://www.volunteer.gov.sg/volunteer/opportunity/details/?id=677832c7-552d-ef11-ac63-027d80ecb760"
+    },
+    {
+      "id": "volunteer-50e13f7904",
+      "area": "CL",
+      "title": "Volunteer Creative Writer",
+      "organiser": "Episodic Volunteering Programme",
+      "location": "28 Irrawaddy Road Singapore 329560",
+      "startsAt": "2027-03-31T01:30:00.000Z",
+      "endsAt": "2027-03-31T10:00:00.000Z",
+      "spotsTotal": 30,
+      "spotsTaken": 0,
+      "signupClosesAt": "2027-03-30T15:59:00.000Z",
+      "description": "Develop engaging stories for an illustrated book series to educate preschoolers about policing work and crime prevention.",
+      "photoUrl": null,
+      "contact": {
+        "type": "website",
+        "value": "https://www.volunteer.gov.sg/volunteer/opportunity/details/?id=6515074d-2cf5-f111-ac92-027d80ecb760"
+      },
+      "joined": false,
+      "friendsGoing": [],
+      "source": "volunteer",
+      "externalUrl": "https://www.volunteer.gov.sg/volunteer/opportunity/details/?id=6515074d-2cf5-f111-ac92-027d80ecb760"
+    },
+    {
+      "id": "volunteer-840c791d04",
+      "area": "CL",
+      "title": "SPF Band Technical Support",
+      "organiser": "Episodic Volunteering Programme",
+      "location": "501 Old Choa Chu Kang Road #01-44 Police Training Command c/o Home Team Academy Singapore 698928 Blk 8",
+      "startsAt": "2027-04-30T00:00:00.000Z",
+      "endsAt": "2027-04-30T10:00:00.000Z",
+      "spotsTotal": 30,
+      "spotsTaken": 0,
+      "signupClosesAt": "2027-04-29T15:59:00.000Z",
+      "description": "Provide essential technical support for the SPF Band by assisting with stage management, lighting, videography, or music editing.",
+      "photoUrl": null,
+      "contact": {
+        "type": "website",
+        "value": "https://www.volunteer.gov.sg/volunteer/opportunity/details/?id=b555c2ce-532d-ef11-ac66-0aec74081c56"
+      },
+      "joined": false,
+      "friendsGoing": [],
+      "source": "volunteer",
+      "externalUrl": "https://www.volunteer.gov.sg/volunteer/opportunity/details/?id=b555c2ce-532d-ef11-ac66-0aec74081c56"
+    },
+    {
+      "id": "volunteer-cc53ff89c9",
+      "area": "CL",
+      "title": "SPF Band Performer (Vocalist)",
+      "organiser": "Episodic Volunteering Programme",
+      "location": "501 Old Choa Chu Kang Road #01-44 Police Training Command c/o Home Team Academy Singapore 698928 Blk 8",
+      "startsAt": "2027-04-30T00:00:00.000Z",
+      "endsAt": "2027-04-30T10:00:00.000Z",
+      "spotsTotal": 30,
+      "spotsTaken": 0,
+      "signupClosesAt": "2027-04-29T15:59:00.000Z",
+      "description": "Share your vocal talents by performing diverse musical genres as a soloist or group member with the SPF Band.",
+      "photoUrl": null,
+      "contact": {
+        "type": "website",
+        "value": "https://www.volunteer.gov.sg/volunteer/opportunity/details/?id=0d1e2121-502d-ef11-ac66-0aec74081c56"
+      },
+      "joined": false,
+      "friendsGoing": [],
+      "source": "volunteer",
+      "externalUrl": "https://www.volunteer.gov.sg/volunteer/opportunity/details/?id=0d1e2121-502d-ef11-ac66-0aec74081c56"
     }
   ]
 }
