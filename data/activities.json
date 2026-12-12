@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T22:00:55.478Z",
+  "generatedAt": "2026-12-12T22:00:37.132Z",
   "activities": [
     {
       "id": "nss-5fa053ec62",
@@ -12,7 +12,7 @@
       "spotsTotal": 20,
       "spotsTaken": 0,
       "signupClosesAt": "2026-12-06T15:59:00.000Z",
-      "description": "Join guided birdwatching sessions at Kranji Marshes to observe various resident and migratory bird species in their natural freshwater habitat.",
+      "description": "Join experienced guides to explore Kranji Marshes Nature Park and observe various resident and migratory bird species in their natural freshwater habitat.",
       "photoUrl": null,
       "contact": {
         "type": "website",
@@ -34,7 +34,7 @@
       "spotsTotal": 15,
       "spotsTaken": 0,
       "signupClosesAt": "2026-11-01T15:59:00.000Z",
-      "description": "Participate in a guided nature walk through Windsor Nature Park to explore secondary forests and learn about Singapore's native biodiversity and conservation efforts.",
+      "description": "Take a leisurely walk through Windsor Nature Park to discover local wildlife and learn about the importance of secondary forests in conserving Singapore's natural heritage.",
       "photoUrl": null,
       "contact": {
         "type": "website",
@@ -144,7 +144,7 @@
       "spotsTotal": 20,
       "spotsTaken": 0,
       "signupClosesAt": "2026-12-20T15:59:00.000Z",
-      "description": "Explore the diverse habitats of Tampines Eco Green, including grasslands and wetlands, to spot various bird species and migrants.",
+      "description": "Explore the diverse habitats of Tampines Eco Green, including grasslands and wetlands, to spot various bird species and potential migrants.",
       "photoUrl": null,
       "contact": {
         "type": "website",
@@ -166,7 +166,7 @@
       "spotsTotal": 15,
       "spotsTaken": 0,
       "signupClosesAt": "2026-12-27T15:59:00.000Z",
-      "description": "Join a guided walk at HortPark to discover urban biodiversity, including butterflies and birds, while learning about Singapore's City in Nature vision.",
+      "description": "Join a guided walk through HortPark to discover urban biodiversity, including butterflies and birds, while learning about the city's vision for nature.",
       "photoUrl": null,
       "contact": {
         "type": "website",
@@ -311,7 +311,7 @@
     },
     {
       "id": "nss-dafbcd3045",
-      "area": "OA",
+      "area": "CL",
       "title": "Seeds of Change: Contested Nature with 4D Mapping",
       "organiser": "Nature Society (Singapore)",
       "location": "JR Fitness, #02-14 Waterloo Centre",
@@ -320,7 +320,7 @@
       "spotsTotal": 30,
       "spotsTaken": 0,
       "signupClosesAt": "2027-01-08T15:59:00.000Z",
-      "description": "Explore the complexities of nature conservation in Singapore, focusing on ecological connectivity and the importance of green spaces for wildlife and community identity.",
+      "description": "Examine the complexities of land use planning and ecological connectivity to understand how trade-offs are made regarding Singapore's green and blue spaces.",
       "photoUrl": null,
       "contact": {
         "type": "website",
