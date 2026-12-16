@@ -141,8 +141,8 @@ document.addEventListener("DOMContentLoaded", async () => {
         <p class="poster-where">${esc(a.location)}</p>
         <div class="poster-foot">
           <ul class="poster-facts">
-            <li class="fact-spots">${st.full ? "<b>Full</b>" : `<b>${st.left} of ${a.spotsTotal}</b> ${st.left === 1 ? "spot" : "spots"} left`}</li>
-            <li${st.closingSoon ? ' class="fact-soon"' : ""}>${st.closed ? "Sign-up closed" : esc(st.closesText)}</li>
+            ${a.source === "rp-intake" || a.spotsKnown === true ? `<li class="fact-spots">${st.full ? "<b>Full</b>" : `<b>${st.left} of ${a.spotsTotal}</b> ${st.left === 1 ? "spot" : "spots"} left`}</li>
+            <li${st.closingSoon ? ' class="fact-soon"' : ""}>${st.closed ? "Sign-up closed" : esc(st.closesText)}</li>` : `<li class="fact-spots">Places: <b>see organiser</b></li>`}
             <li>${going(a)}</li>
             <li class="fact-area">${esc(AREAS[a.area].name)}</li>
           </ul>

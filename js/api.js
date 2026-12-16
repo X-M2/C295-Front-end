@@ -64,6 +64,7 @@
   // Without activitiesUrl, sample mode uses the made-up activities in js/sample-data.js.
 
   let activitiesFile = null;
+  let activitiesUpdatedAt = null;
   function loadActivities() {
     if (!cfg.activitiesUrl) return Promise.resolve(window.SAMPLE_DATA.activities);
     if (!activitiesFile) {
@@ -77,6 +78,8 @@
         if (!res.ok) throw new ApiError(`Couldn't load activities (${res.status}).`, res.status);
         let data;
         try { data = await res.json(); } catch { throw new ApiError("The activities file is broken.", 500); }
+        // When the list was last refreshed by the daily import (shown on the activity page)
+        activitiesUpdatedAt = data?.generatedAt || data?.updatedAt || null;
         return Array.isArray(data?.activities) ? data.activities : [];
       })();
       activitiesFile.catch(() => { activitiesFile = null; }); // let the next call retry
@@ -139,6 +142,7 @@
     isSample: cfg.useSampleData,
     // Only the activities themselves are made up (shows the "Sample data" badge on Browse).
     activitiesAreSample: cfg.useSampleData && !cfg.activitiesUrl,
+    activitiesUpdatedAt: () => activitiesUpdatedAt,
 
     async listActivities() {
       if (cfg.useSampleData) {

@@ -8,6 +8,79 @@ document.addEventListener("DOMContentLoaded", async () => {
 
   document.querySelectorAll("[data-icon]").forEach((el) => (el.innerHTML = icon(el.dataset.icon)));
 
+
+  // ---- event-page helpers -----------------------------------------------------
+  // Plain names for where an activity came from (the "source" field set by the n8n import)
+  const SOURCES = {
+    nss: "Nature Society (Singapore)",
+    volunteer: "volunteer.gov.sg",
+    "rp-intake": "an organiser, via our submission form",
+  };
+  // Only organisers using our form give a real number of places and a real deadline.
+  // For other sources the site's numbers are placeholders, so don't show them as facts.
+  const hasRealSpots = (a) => a.source === "rp-intake" || a.spotsKnown === true;
+  const sourceName = (a) => SOURCES[a.source] || (a.source ? String(a.source) : "");
+  const signupUrl = (a) => {
+    const u = a.externalUrl || (a.contact?.type === "website" ? a.contact.value : "");
+    return /^https?:\/\//i.test(String(u || "")) ? String(u) : "";
+  };
+  const hostOf = (u) => (String(u).match(/^https?:\/\/(?:www\.)?([^\/?#]+)/i) || [, ""])[1];
+  const mapUrl = (place) => `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${place}, Singapore`)}`;
+  const shortDay = (d) => new Date(d).toLocaleDateString("en-SG", { weekday: "short", day: "numeric", month: "short", year: "numeric" });
+
+  // A programme with several sessions: "until" date from the import, or from the note in the description
+  function seriesUntil(a) {
+    if (a.sessionsUntil) return a.sessionsUntil;
+    const m = String(a.description || "").match(/more sessions until (\d{4}-\d{2}-\d{2})/i);
+    return m ? m[1] : null;
+  }
+  const cleanDescription = (a) => String(a.description || "").replace(/^First session shown\..*?for all dates\.\s*/i, "");
+
+  // "Good to know": use the fields when the import provides them, else look for them in the text.
+  function goodToKnow(a) {
+    const text = `${a.title || ""} ${a.description || ""}`;
+    const found = [];
+    const age = a.ageLimit
+      || (text.match(/\[R(\d{2})\]/) ? `${text.match(/\[R(\d{2})\]/)[1]} and above` : null)
+      || (text.match(/\b(?:aged?\s*)?(\d{1,2})\s*(?:years?(?:\s*old)?|yrs?)?\s*(?:and|&)\s*(?:above|older)\b/i) ? `${text.match(/\b(?:aged?\s*)?(\d{1,2})\s*(?:years?(?:\s*old)?|yrs?)?\s*(?:and|&)\s*(?:above|older)\b/i)[1]} and above` : null)
+      || (text.match(/\b(\d{2})\+/) ? `${text.match(/\b(\d{2})\+/)[1]} and above` : null);
+    const price = text.match(/(?:S\$|\$)\s?\d+(?:\.\d{2})?/);
+    const cost = a.cost || (/\bfree\b/i.test(text) ? "Free" : price ? price[0].replace(/\s/g, "") : null);
+    const bringM = text.match(/[^.]*\b(?:bring|wear)\b[^.]*\./i);
+    const bring = a.whatToBring || (bringM ? bringM[0].trim() : null);
+    if (age) found.push(["Age", age]);
+    if (cost) found.push(["Cost", cost]);
+    if (bring) found.push(["Bring / wear", bring]);
+    const missing = [!age && "age limit", !cost && "cost", !bring && "what to bring"].filter(Boolean);
+    return { found, missing };
+  }
+
+  // Calendar file (.ics) for "Add to calendar"
+  function icsFor(a) {
+    const z = (d) => new Date(d).toISOString().replace(/[-:]/g, "").replace(/\.\d{3}/, "");
+    const t = (s) => String(s || "").replace(/[\\,;]/g, (c) => `\\${c}`).replace(/\n/g, "\\n");
+    return [
+      "BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//C295//Activities//EN", "BEGIN:VEVENT",
+      `UID:${a.id}@c295`, `DTSTAMP:${z(new Date())}`, `DTSTART:${z(a.startsAt)}`, `DTEND:${z(a.endsAt)}`,
+      `SUMMARY:${t(a.title)}`, `LOCATION:${t(a.location)}`,
+      `DESCRIPTION:${t(`${cleanDescription(a)}${signupUrl(a) ? `\n\nSign up: ${signupUrl(a)}` : ""}`)}`,
+      ...(signupUrl(a) ? [`URL:${signupUrl(a)}`] : []),
+      "END:VEVENT", "END:VCALENDAR",
+    ].join("\r\n");
+  }
+  const googleCalUrl = (a) => {
+    const z = (d) => new Date(d).toISOString().replace(/[-:]/g, "").replace(/\.\d{3}/, "");
+    return `https://calendar.google.com/calendar/render?action=TEMPLATE&text=${encodeURIComponent(a.title)}&dates=${z(a.startsAt)}/${z(a.endsAt)}&location=${encodeURIComponent(a.location || "")}&details=${encodeURIComponent(signupUrl(a) ? `Sign up: ${signupUrl(a)}` : "")}`;
+  };
+
+  function sourceLine(a) {
+    const from = sourceName(a);
+    const at = a.updatedAt || api.activitiesUpdatedAt?.();
+    const when = at ? new Date(at).toLocaleString("en-SG", { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit", hour12: false }) : "";
+    if (!from && !when) return "";
+    return `<p class="source-line">${from ? `From ${esc(from)}` : ""}${from && when ? " · " : ""}${when ? `list updated ${esc(when)}` : ""}. Always check the organiser's page before you go.</p>`;
+  }
+
   function draftMessage(a) {
     const s = api.session.get();
     const who = s ? s.name : "[your name]";
@@ -29,9 +102,7 @@ document.addEventListener("DOMContentLoaded", async () => {
     if (!value) return "";
     const link = (href, iconName, label) =>
       `<a class="side-link" href="${esc(href)}"${href.startsWith("mailto:") ? "" : ' target="_blank" rel="noopener"'}>${icon(iconName)}${label}</a>`;
-    if (type === "website") {
-      return /^https?:\/\//i.test(value) ? link(value, "link", "Organiser's sign-up page") : "";
-    }
+    if (type === "website") return ""; // shown as the main "Sign up on …" button instead
     if (type === "whatsapp") {
       const digits = value.replace(/\D/g, "");
       return digits ? link(`https://wa.me/${digits}?text=${encodeURIComponent(draftMessage(a))}`, "chat", "WhatsApp the organiser") : "";
@@ -68,8 +139,10 @@ document.addEventListener("DOMContentLoaded", async () => {
     if (st.full) return `<button type="button" class="btn btn-block" disabled>Full</button><p class="muted small">All ${a.spotsTotal} spots are taken.</p>`;
     if (st.closed) return `<button type="button" class="btn btn-block" disabled>Sign-up closed</button>`;
     const signedIn = !!api.session.get();
-    return `<button type="button" class="btn btn-primary btn-block btn-lg" data-join>Join</button>
-      ${signedIn ? "" : `<p class="muted small">You'll sign in first, then come straight back here.</p>`}`;
+    const ext = signupUrl(a);
+    return `${ext ? `<a class="btn btn-primary btn-block btn-lg" href="${esc(ext)}" target="_blank" rel="noopener">${icon("link")}Sign up on ${esc(hostOf(ext))}</a>` : ""}
+      <button type="button" class="btn ${ext ? "" : "btn-primary btn-lg "}btn-block" data-join>${ext ? "I'm going (tell RP friends)" : "Join"}</button>
+      <p class="muted small">${ext ? "Your place is confirmed by the organiser's sign-up page. \"I'm going\" only lets RP friends see you're going." : ""}${signedIn ? "" : `${ext ? " " : ""}You'll sign in first, then come straight back here.`}</p>`;
   }
 
   function render() {
@@ -79,6 +152,8 @@ document.addEventListener("DOMContentLoaded", async () => {
     const [wd, dm] = window.ui.posterDate(new Date(a.startsAt));
     const stamp = st.joined ? "Going" : st.full ? "Full" : st.closed ? "Closed" : st.ended ? "Ended" : "";
     const pct = Math.min(100, Math.round((a.spotsTaken / a.spotsTotal) * 100));
+    const until = seriesUntil(a);
+    const gtk = goodToKnow(a);
     document.title = `${a.title} · ${window.APP_CONFIG.appName}`;
 
     content.innerHTML = `
@@ -94,9 +169,12 @@ document.addEventListener("DOMContentLoaded", async () => {
         <div class="detail-grid">
           <div class="detail-main">
             <dl class="facts">
-              <div><dt>${icon("calendar")}When</dt><dd>${esc(longDate(a.startsAt))}, ${time(a.startsAt)}–${time(a.endsAt)}</dd></div>
-              <div><dt>${icon("pin")}Where</dt><dd>${esc(a.location)}</dd></div>
+              <div><dt>${icon("calendar")}When</dt><dd>${esc(longDate(a.startsAt))}, ${time(a.startsAt)}–${time(a.endsAt)}
+                ${until ? `<span class="series-note">First session. More sessions until ${esc(shortDay(until))}: see the organiser's page for all dates.</span>` : ""}</dd></div>
+              <div><dt>${icon("pin")}Where</dt><dd>${esc(a.location)}
+                ${a.location && !/^see /i.test(a.location) ? `<a class="map-link" href="${esc(mapUrl(a.location))}" target="_blank" rel="noopener">Open in Google Maps</a>` : ""}</dd></div>
               <div><dt>${icon("flag")}Organiser</dt><dd>${esc(a.organiser)}${a.isSample ? `<span class="badge-sample" title="Made-up demo data">Sample</span>` : ""}</dd></div>
+              <div><dt>${icon("people")}Category</dt><dd>${esc(area.name)}</dd></div>
             </dl>
 
             ${a.photoUrl ? `
@@ -107,7 +185,13 @@ document.addEventListener("DOMContentLoaded", async () => {
 
             <section class="detail-section" aria-labelledby="about-h">
               <h2 id="about-h">About</h2>
-              <p class="prose">${esc(a.description)}</p>
+              <p class="prose">${esc(cleanDescription(a))}</p>
+            </section>
+
+            <section class="detail-section" aria-labelledby="know-h">
+              <h2 id="know-h">Good to know</h2>
+              ${gtk.found.length ? `<dl class="know">${gtk.found.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join("")}</dl>` : ""}
+              ${gtk.missing.length ? `<p class="muted small">${gtk.found.length ? "Not stated" : "The listing doesn't say"}: ${gtk.missing.join(", ")}. Check ${signupUrl(a) ? `<a href="${esc(signupUrl(a))}" target="_blank" rel="noopener">the organiser's page</a>` : "with the organiser"} before you go.</p>` : ""}
             </section>
 
             <section class="detail-section" aria-labelledby="going-h">
@@ -118,18 +202,34 @@ document.addEventListener("DOMContentLoaded", async () => {
 
           <aside class="detail-side" aria-label="Sign up">
             <div class="side-panel">
-              <div class="row-spots${st.full ? " is-full" : ""}${st.fewLeft ? " is-few" : ""}">
+              ${hasRealSpots(a) ? `<div class="row-spots${st.full ? " is-full" : ""}${st.fewLeft ? " is-few" : ""}">
                 <span class="spots-text spots-lg">${spotsText(st, a)}</span>
                 <span class="meter" aria-hidden="true"><span style="width:${pct}%"></span></span>
                 <span class="closes${st.closingSoon ? " is-soon" : ""}">${st.closed ? "Sign-up closed" : esc(st.closesText)}</span>
-              </div>
+              </div>` : `<div class="row-spots">
+                <span class="spots-text spots-lg">${st.ended ? "Ended" : "Places open"}</span>
+                <span class="closes">Places left and sign-up deadline: see the organiser's page.</span>
+              </div>`}
               <div class="side-action">${action(a, st)}</div>
               ${contactLink(a)}
+              ${st.ended ? "" : `<div class="cal-links">
+                <button type="button" class="side-link" data-ics>${icon("calendar")}Add to calendar (.ics)</button>
+                <a class="side-link" href="${esc(googleCalUrl(a))}" target="_blank" rel="noopener">${icon("calendar")}Add to Google Calendar</a>
+              </div>`}
+              ${sourceLine(a)}
             </div>
           </aside>
         </div>
       </article>`;
   }
+
+  content.addEventListener("click", (e) => {
+    if (!e.target.closest("[data-ics]") || !activity) return;
+    const url = URL.createObjectURL(new Blob([icsFor(activity)], { type: "text/calendar" }));
+    const link = Object.assign(document.createElement("a"), { href: url, download: `${activity.title.replace(/[^\w ]+/g, "").trim().slice(0, 50) || "activity"}.ics` });
+    document.body.append(link); link.click(); link.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+  });
 
   content.addEventListener("click", async (e) => {
     const joinBtn = e.target.closest("[data-join]");
