@@ -36,25 +36,6 @@ document.addEventListener("DOMContentLoaded", async () => {
   }
   const cleanDescription = (a) => String(a.description || "").replace(/^First session shown\..*?for all dates\.\s*/i, "");
 
-  // "Good to know": use the fields when the import provides them, else look for them in the text.
-  function goodToKnow(a) {
-    const text = `${a.title || ""} ${a.description || ""}`;
-    const found = [];
-    const age = a.ageLimit
-      || (text.match(/\[R(\d{2})\]/) ? `${text.match(/\[R(\d{2})\]/)[1]} and above` : null)
-      || (text.match(/\b(?:aged?\s*)?(\d{1,2})\s*(?:years?(?:\s*old)?|yrs?)?\s*(?:and|&)\s*(?:above|older)\b/i) ? `${text.match(/\b(?:aged?\s*)?(\d{1,2})\s*(?:years?(?:\s*old)?|yrs?)?\s*(?:and|&)\s*(?:above|older)\b/i)[1]} and above` : null)
-      || (text.match(/\b(\d{2})\+/) ? `${text.match(/\b(\d{2})\+/)[1]} and above` : null);
-    const price = text.match(/(?:S\$|\$)\s?\d+(?:\.\d{2})?/);
-    const cost = a.cost || (/\bfree\b/i.test(text) ? "Free" : price ? price[0].replace(/\s/g, "") : null);
-    const bringM = text.match(/[^.]*\b(?:bring|wear)\b[^.]*\./i);
-    const bring = a.whatToBring || (bringM ? bringM[0].trim() : null);
-    if (age) found.push(["Age", age]);
-    if (cost) found.push(["Cost", cost]);
-    if (bring) found.push(["Bring / wear", bring]);
-    const missing = [!age && "age limit", !cost && "cost", !bring && "what to bring"].filter(Boolean);
-    return { found, missing };
-  }
-
   // Calendar file (.ics) for "Add to calendar"
   function icsFor(a) {
     const z = (d) => new Date(d).toISOString().replace(/[-:]/g, "").replace(/\.\d{3}/, "");
@@ -153,7 +134,6 @@ document.addEventListener("DOMContentLoaded", async () => {
     const stamp = st.joined ? "Going" : st.full ? "Full" : st.closed ? "Closed" : st.ended ? "Ended" : "";
     const pct = Math.min(100, Math.round((a.spotsTaken / a.spotsTotal) * 100));
     const until = seriesUntil(a);
-    const gtk = goodToKnow(a);
     document.title = `${a.title} · ${window.APP_CONFIG.appName}`;
 
     content.innerHTML = `
@@ -186,12 +166,6 @@ document.addEventListener("DOMContentLoaded", async () => {
             <section class="detail-section" aria-labelledby="about-h">
               <h2 id="about-h">About</h2>
               <p class="prose">${esc(cleanDescription(a))}</p>
-            </section>
-
-            <section class="detail-section" aria-labelledby="know-h">
-              <h2 id="know-h">Good to know</h2>
-              ${gtk.found.length ? `<dl class="know">${gtk.found.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join("")}</dl>` : ""}
-              ${gtk.missing.length ? `<p class="muted small">${gtk.found.length ? "Not stated" : "The listing doesn't say"}: ${gtk.missing.join(", ")}. Check ${signupUrl(a) ? `<a href="${esc(signupUrl(a))}" target="_blank" rel="noopener">the organiser's page</a>` : "with the organiser"} before you go.</p>` : ""}
             </section>
 
             <section class="detail-section" aria-labelledby="going-h">

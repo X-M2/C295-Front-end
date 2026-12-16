@@ -436,17 +436,13 @@ select {
 .side-link:hover { color: var(--paper); text-decoration: underline; }
 button.side-link { background: none; border: 0; padding: 0; font: inherit; cursor: pointer; }
 
-/* Event page: series note, map link, good to know, calendar, source */
+/* Event page: series note, map link, calendar, source */
 .series-note { display: block; margin-top: 6px; font-size: var(--t-sm); font-weight: 500; color: var(--soon); }
 .map-link { display: block; margin-top: 6px; font-size: var(--t-sm); font-weight: 650; color: var(--paper-2); }
 .map-link:hover { color: var(--paper); }
-.know { display: grid; gap: 10px; margin: 0; }
-.know div { display: grid; grid-template-columns: 9.5rem minmax(0, 1fr); gap: 12px; }
-.know dt { font-size: var(--t-sm); font-weight: 700; color: var(--paper-2); }
-.know dd { margin: 0; }
 .cal-links { display: grid; gap: 10px; }
 .source-line { margin: 0; padding-top: 14px; border-top: 1px solid var(--rule); font-size: var(--t-sm); color: var(--paper-3); }
-@media (max-width: 560px) { .know div { grid-template-columns: minmax(0, 1fr); gap: 2px; } }
+
 
 .skeleton-detail { display: grid; gap: 14px; }
 .skeleton-detail > span { display: block; height: 22px; background: var(--ground-2); animation: pulse 1.4s ease-in-out infinite; }
