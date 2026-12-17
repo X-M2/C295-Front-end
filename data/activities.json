@@ -1,50 +1,6 @@
 {
-  "generatedAt": "2026-12-16T22:01:01.547Z",
+  "generatedAt": "2026-12-17T22:00:57.168Z",
   "activities": [
-    {
-      "id": "volunteer-31a24f5651",
-      "area": "SL",
-      "title": "[West/Jurong East] My First Skool @ Westgate Christmas Event",
-      "organiser": "Families for Life",
-      "location": "00 3 Gateway Drive #05-02 Westgate Singapore 608532",
-      "startsAt": "2026-12-21T01:00:00.000Z",
-      "endsAt": "2026-12-21T04:00:00.000Z",
-      "spotsTotal": 30,
-      "spotsTaken": 0,
-      "signupClosesAt": "2026-12-20T15:59:00.000Z",
-      "description": "Assist in organizing festive activities and engaging families to create joyful memories at a preschool Christmas event.",
-      "photoUrl": null,
-      "contact": {
-        "type": "website",
-        "value": "https://www.volunteer.gov.sg/volunteer/opportunity/details/?id=8d845490-0ef9-f111-ac94-027d80ecb760"
-      },
-      "joined": false,
-      "friendsGoing": [],
-      "source": "volunteer",
-      "externalUrl": "https://www.volunteer.gov.sg/volunteer/opportunity/details/?id=8d845490-0ef9-f111-ac94-027d80ecb760"
-    },
-    {
-      "id": "volunteer-c5b2e9a780",
-      "area": "HL",
-      "title": "[N3] (New) (YCK) ActiveSG Sports Fiesta: Play As One!",
-      "organiser": "Team Nila",
-      "location": "214 Ang Mo Kio Avenue 9 Yio Chu Kang Sports Hall Singapore 569780",
-      "startsAt": "2026-12-23T06:00:00.000Z",
-      "endsAt": "2026-12-23T08:00:00.000Z",
-      "spotsTotal": 30,
-      "spotsTaken": 0,
-      "signupClosesAt": "2026-12-22T15:59:00.000Z",
-      "description": "Support a sports fiesta aimed at encouraging families to participate in regular physical activities and sports.",
-      "photoUrl": null,
-      "contact": {
-        "type": "website",
-        "value": "https://www.volunteer.gov.sg/volunteer/opportunity/details/?id=1491ae20-e4e7-f111-ac90-027d80ecb760"
-      },
-      "joined": false,
-      "friendsGoing": [],
-      "source": "volunteer",
-      "externalUrl": "https://www.volunteer.gov.sg/volunteer/opportunity/details/?id=1491ae20-e4e7-f111-ac90-027d80ecb760"
-    },
     {
       "id": "volunteer-6c642a2edb",
       "area": "HL",
@@ -56,7 +12,7 @@
       "spotsTotal": 30,
       "spotsTaken": 0,
       "signupClosesAt": "2026-12-22T15:59:00.000Z",
-      "description": "Assist in a community sports event designed to promote active lifestyles and sports participation among families.",
+      "description": "Support the sports fiesta by encouraging community participation in various physical activities and sports programmes to promote an active lifestyle.",
       "photoUrl": null,
       "contact": {
         "type": "website",
@@ -122,7 +78,7 @@
       "spotsTotal": 20,
       "spotsTaken": 0,
       "signupClosesAt": "2026-12-20T15:59:00.000Z",
-      "description": "Observe diverse bird species and migrant birds in their natural habitat at Tampines Eco Green park.",
+      "description": "Explore Tampines Eco Green to observe various bird species and migrant birds in their natural habitat during this guided nature walk.",
       "photoUrl": null,
       "contact": {
         "type": "website",
@@ -144,7 +100,7 @@
       "spotsTotal": 15,
       "spotsTaken": 0,
       "signupClosesAt": "2026-12-27T15:59:00.000Z",
-      "description": "Join a guided walk through HortPark to discover local biodiversity and learn about Singapore's urban green spaces.",
+      "description": "Join a leisurely walk through HortPark to discover local biodiversity, including butterflies, birds, and squirrels, while learning about Singapore's urban green spaces.",
       "photoUrl": null,
       "contact": {
         "type": "website",
@@ -166,7 +122,7 @@
       "spotsTotal": 30,
       "spotsTaken": 0,
       "signupClosesAt": "2026-12-30T15:59:00.000Z",
-      "description": "Engage with families and share resources during a community countdown celebration to foster stronger family bonds.",
+      "description": "Help facilitate community games and activities at the waterfront countdown event to foster family bonding and celebrate the new year.",
       "photoUrl": null,
       "contact": {
         "type": "website",
@@ -188,7 +144,7 @@
       "spotsTotal": 30,
       "spotsTaken": 0,
       "signupClosesAt": "2027-01-05T15:59:00.000Z",
-      "description": "Support persons with disabilities in recreational basketball to encourage physical activity and social engagement.",
+      "description": "Join as a befriender to support persons with disabilities in playing recreational basketball, promoting physical activity and social interaction.",
       "photoUrl": null,
       "contact": {
         "type": "website",
@@ -210,7 +166,7 @@
       "spotsTotal": 30,
       "spotsTaken": 0,
       "signupClosesAt": "2027-01-06T15:59:00.000Z",
-      "description": "Befriend persons with disabilities while playing recreational badminton to promote an active lifestyle and social interaction.",
+      "description": "Befriend and support persons with disabilities as they participate in recreational badminton to maintain an active and healthy lifestyle.",
       "photoUrl": null,
       "contact": {
         "type": "website",
@@ -232,7 +188,7 @@
       "spotsTotal": 30,
       "spotsTaken": 0,
       "signupClosesAt": "2027-01-07T15:59:00.000Z",
-      "description": "Support persons with disabilities in recreational badminton to help them stay active and socially connected.",
+      "description": "Facilitate recreational badminton for persons with disabilities to help them stay active and enjoy sports in a supportive social setting.",
       "photoUrl": null,
       "contact": {
         "type": "website",
@@ -254,7 +210,7 @@
       "spotsTotal": 30,
       "spotsTaken": 0,
       "signupClosesAt": "2027-01-08T15:59:00.000Z",
-      "description": "Support athletes with intellectual disabilities in the pool during their swimming training sessions.",
+      "description": "Provide in-pool support for athletes with intellectual disabilities to help them engage in swimming activities and reach their sporting potential.",
       "photoUrl": null,
       "contact": {
         "type": "website",
@@ -264,28 +220,6 @@
       "friendsGoing": [],
       "source": "volunteer",
       "externalUrl": "https://www.volunteer.gov.sg/volunteer/opportunity/details/?id=05fa1cce-92f7-f111-ac94-027d80ecb760"
-    },
-    {
-      "id": "volunteer-b26a122abd",
-      "area": "SL",
-      "title": "Community Nursing Event (Jan - Feb 2027)",
-      "organiser": "Singapore General Hospital",
-      "location": "52 Marine Terrace -189 Montfort Makan Singapore 440052",
-      "startsAt": "2027-01-09T00:30:00.000Z",
-      "endsAt": "2027-01-09T04:00:00.000Z",
-      "spotsTotal": 30,
-      "spotsTaken": 0,
-      "signupClosesAt": "2027-01-08T15:59:00.000Z",
-      "description": "Support community health events by assisting with operations, registration, and facilitating activities to promote resident wellbeing.",
-      "photoUrl": null,
-      "contact": {
-        "type": "website",
-        "value": "https://www.volunteer.gov.sg/volunteer/opportunity/details/?id=cd7ee5e4-4cf8-f111-ac94-027d80ecb760"
-      },
-      "joined": false,
-      "friendsGoing": [],
-      "source": "volunteer",
-      "externalUrl": "https://www.volunteer.gov.sg/volunteer/opportunity/details/?id=cd7ee5e4-4cf8-f111-ac94-027d80ecb760"
     },
     {
       "id": "nss-dafbcd3045",
@@ -298,7 +232,7 @@
       "spotsTotal": 30,
       "spotsTaken": 0,
       "signupClosesAt": "2027-01-08T15:59:00.000Z",
-      "description": "Explore the relationship between nature and urban development through ecological mapping and discussions on preserving green spaces.",
+      "description": "Learn about ecological connectivity and the complex relationship between nature conservation and urban development in Singapore through this mapping-focused session.",
       "photoUrl": null,
       "contact": {
         "type": "website",
@@ -320,7 +254,7 @@
       "spotsTotal": 30,
       "spotsTaken": 0,
       "signupClosesAt": "2027-01-08T15:59:00.000Z",
-      "description": "Help pack and distribute textbooks to support students from tuition programs as they prepare for the new academic year.",
+      "description": "Help students prepare for the new academic year by packing and distributing essential textbooks to those in need.",
       "photoUrl": null,
       "contact": {
         "type": "website",
@@ -342,7 +276,7 @@
       "spotsTotal": 30,
       "spotsTaken": 0,
       "signupClosesAt": "2027-01-08T15:59:00.000Z",
-      "description": "Act as a befriender for persons with disabilities during recreational basketball sessions to promote active living.",
+      "description": "Support individuals with autism spectrum disorder in recreational basketball sessions to encourage physical fitness and community engagement.",
       "photoUrl": null,
       "contact": {
         "type": "website",
@@ -364,7 +298,7 @@
       "spotsTotal": 30,
       "spotsTaken": 0,
       "signupClosesAt": "2027-01-09T15:59:00.000Z",
-      "description": "Play recreational tennis with persons with disabilities to foster social inclusion and physical wellbeing.",
+      "description": "Act as a befriender for individuals with autism spectrum disorder during recreational tennis sessions to promote physical well-being and social inclusion.",
       "photoUrl": null,
       "contact": {
         "type": "website",
@@ -386,7 +320,7 @@
       "spotsTotal": 30,
       "spotsTaken": 0,
       "signupClosesAt": "2027-01-11T15:59:00.000Z",
-      "description": "Befriend persons with disabilities during recreational badminton sessions to promote physical health and social interaction.",
+      "description": "Support persons with disabilities in recreational badminton to promote physical health, social interaction, and friendship in an inclusive environment.",
       "photoUrl": null,
       "contact": {
         "type": "website",
@@ -408,7 +342,7 @@
       "spotsTotal": 30,
       "spotsTaken": 0,
       "signupClosesAt": "2027-01-14T15:59:00.000Z",
-      "description": "Help facilitate track and field events to support the local athletics community and athlete development.",
+      "description": "Assist in the operations of track and field events to support the local athletics community and help competitions run successfully.",
       "photoUrl": null,
       "contact": {
         "type": "website",
@@ -430,7 +364,7 @@
       "spotsTotal": 30,
       "spotsTaken": 0,
       "signupClosesAt": "2027-01-14T15:59:00.000Z",
-      "description": "Assist with the operational requirements of the National Beach Youth Series to support youth beach volleyball development.",
+      "description": "Support the operational needs of the National Beach Youth Series to help promote beach volleyball and foster talent development among youth.",
       "photoUrl": null,
       "contact": {
         "type": "website",
@@ -452,7 +386,7 @@
       "spotsTotal": 30,
       "spotsTaken": 0,
       "signupClosesAt": "2027-01-15T15:59:00.000Z",
-      "description": "Participate in a citizen science study by observing and recording herons and other birds in their natural environment.",
+      "description": "Participate in a citizen science study by observing and recording data on herons, egrets, and bitterns to support biodiversity conservation.",
       "photoUrl": null,
       "contact": {
         "type": "website",
@@ -474,7 +408,7 @@
       "spotsTotal": 30,
       "spotsTaken": 0,
       "signupClosesAt": "2027-01-15T15:59:00.000Z",
-      "description": "Provide in-pool support and companionship to athletes with intellectual disabilities during their swimming sessions.",
+      "description": "Support athletes with intellectual disabilities during swimming sessions by providing assistance in the pool to help them develop their skills.",
       "photoUrl": null,
       "contact": {
         "type": "website",
@@ -496,7 +430,7 @@
       "spotsTotal": 30,
       "spotsTaken": 0,
       "signupClosesAt": "2027-01-15T15:59:00.000Z",
-      "description": "Assist athletes with intellectual disabilities in the pool to support their swimming outreach program.",
+      "description": "Assist athletes with intellectual disabilities in the swimming pool to support their participation in sports and improve their confidence.",
       "photoUrl": null,
       "contact": {
         "type": "website",
@@ -506,6 +440,28 @@
       "friendsGoing": [],
       "source": "volunteer",
       "externalUrl": "https://www.volunteer.gov.sg/volunteer/opportunity/details/?id=a49d47ed-93f7-f111-ac94-027d80ecb760"
+    },
+    {
+      "id": "nss-6289551f53",
+      "area": "OA",
+      "title": "Plant Painting and Singapore Botanic Gardens",
+      "organiser": "Nature Society (Singapore)",
+      "location": "Singapore Botanic Gardens, 1 Cluny Rd, Singapore, 259569",
+      "startsAt": "2027-01-16T08:00:00.000Z",
+      "endsAt": "2027-01-16T10:00:00.000Z",
+      "spotsTotal": 20,
+      "spotsTaken": 0,
+      "signupClosesAt": "2027-01-10T15:59:00.000Z",
+      "description": "Discover plant morphology and create art using traditional Indian folk techniques in this workshop held at the Singapore Botanic Gardens.",
+      "photoUrl": null,
+      "contact": {
+        "type": "website",
+        "value": "https://www.nss.org.sg/events/plant-painting-and-singapore-botanic-gardens/"
+      },
+      "joined": false,
+      "friendsGoing": [],
+      "source": "nss",
+      "externalUrl": "https://www.nss.org.sg/events/plant-painting-and-singapore-botanic-gardens/"
     },
     {
       "id": "volunteer-c4802f45cd",
@@ -518,7 +474,7 @@
       "spotsTotal": 30,
       "spotsTaken": 0,
       "signupClosesAt": "2027-01-20T15:59:00.000Z",
-      "description": "Guide patients with limited mobility to their hospital appointments and provide companionship to ensure they receive timely care.",
+      "description": "Provide companionship and wheelchair assistance to patients with limited mobility, helping them navigate the hospital for their appointments.",
       "photoUrl": null,
       "contact": {
         "type": "website",
@@ -528,6 +484,28 @@
       "friendsGoing": [],
       "source": "volunteer",
       "externalUrl": "https://www.volunteer.gov.sg/volunteer/opportunity/details/?id=1cdca9e2-83ef-f111-ac92-027d80ecb760"
+    },
+    {
+      "id": "nss-c277d11d44",
+      "area": "OA",
+      "title": "Plant Walk at Rifle Range Nature Park",
+      "organiser": "Nature Society (Singapore)",
+      "location": "Rifle Range, Rifle Range Rd, Singapore 589322, Singapore",
+      "startsAt": "2027-01-23T01:00:00.000Z",
+      "endsAt": "2027-01-23T03:00:00.000Z",
+      "spotsTotal": 20,
+      "spotsTaken": 0,
+      "signupClosesAt": "2027-01-17T15:59:00.000Z",
+      "description": "Participate in a guided botanical walk through Rifle Range Nature Park to explore various trails and learn about local plant life.",
+      "photoUrl": null,
+      "contact": {
+        "type": "website",
+        "value": "https://www.nss.org.sg/events/plant-walk-at-rifle-range-nature-park/"
+      },
+      "joined": false,
+      "friendsGoing": [],
+      "source": "nss",
+      "externalUrl": "https://www.nss.org.sg/events/plant-walk-at-rifle-range-nature-park/"
     },
     {
       "id": "volunteer-0efdd6ed12",
@@ -540,7 +518,7 @@
       "spotsTotal": 30,
       "spotsTaken": 0,
       "signupClosesAt": "2027-01-22T15:59:00.000Z",
-      "description": "Serve as an event champion by managing registration, ushering, and engaging families during a community play event.",
+      "description": "Assist in managing event operations, including registration and family engagement, to ensure a smooth experience for participants at the play event.",
       "photoUrl": null,
       "contact": {
         "type": "website",
@@ -552,8 +530,30 @@
       "externalUrl": "https://www.volunteer.gov.sg/volunteer/opportunity/details/?id=ab230410-73f3-f111-ac92-027d80ecb760"
     },
     {
-      "id": "volunteer-331d3aa0b6",
+      "id": "nss-beb5e4778f",
       "area": "OA",
+      "title": "Night Macrophotography at Bukit Batok Nature Park",
+      "organiser": "Nature Society (Singapore)",
+      "location": "Bukit Batok Nature Park, Cnr Bukit Batok East Avenue 2, Bukit Batok East Ave 6, and, 659761",
+      "startsAt": "2027-01-30T11:30:00.000Z",
+      "endsAt": "2027-01-30T13:30:00.000Z",
+      "spotsTotal": 15,
+      "spotsTaken": 0,
+      "signupClosesAt": "2027-01-24T15:59:00.000Z",
+      "description": "Learn to spot and photograph nocturnal insects in their natural environment during this beginner-friendly night macrophotography session at Bukit Batok Nature Park.",
+      "photoUrl": null,
+      "contact": {
+        "type": "website",
+        "value": "https://www.nss.org.sg/events/night-macrophotography-at-bukit-batok-nature-park/"
+      },
+      "joined": false,
+      "friendsGoing": [],
+      "source": "nss",
+      "externalUrl": "https://www.nss.org.sg/events/night-macrophotography-at-bukit-batok-nature-park/"
+    },
+    {
+      "id": "volunteer-331d3aa0b6",
+      "area": "SL",
       "title": "Horticulture Maintenance @ Pasir Ris Park 2026_Copy",
       "organiser": "National Parks Board",
       "location": "159T Jalan Loyang Besar Pasir Ris Park Singapore 506927",
@@ -562,7 +562,7 @@
       "spotsTotal": 30,
       "spotsTaken": 0,
       "signupClosesAt": "2027-01-30T15:59:00.000Z",
-      "description": "Learn basic gardening skills like weeding and planting while helping maintain the landscape at Pasir Ris Park.",
+      "description": "Contribute to park maintenance by learning and applying gardening skills such as weeding, mulching, and planting at Pasir Ris Park.",
       "photoUrl": null,
       "contact": {
         "type": "website",
@@ -628,7 +628,7 @@
       "spotsTotal": 30,
       "spotsTaken": 0,
       "signupClosesAt": "2027-03-30T15:59:00.000Z",
-      "description": "Write engaging stories for a book series to teach preschoolers about policing and crime prevention.",
+      "description": "Develop engaging stories for a book series designed to teach preschoolers about crime prevention and the work of police officers.",
       "photoUrl": null,
       "contact": {
         "type": "website",
