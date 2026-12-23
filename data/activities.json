@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T22:00:58.104Z",
+  "generatedAt": "2026-12-23T22:01:00.117Z",
   "activities": [
     {
       "id": "nss-06e70253e1",
@@ -12,7 +12,7 @@
       "spotsTotal": 20,
       "spotsTaken": 0,
       "signupClosesAt": "2026-12-20T15:59:00.000Z",
-      "description": "Explore Tampines Eco Green to observe various bird species in their natural habitats, including grasslands and wetlands.",
+      "description": "Join a guided birdwatching walk at Tampines Eco Green to observe various bird species in their natural habitats.",
       "photoUrl": null,
       "contact": {
         "type": "website",
@@ -24,26 +24,26 @@
       "externalUrl": "https://www.nss.org.sg/events/birdwatching-walk-at-tampines-eco-green/"
     },
     {
-      "id": "volunteer-c5b2e9a780",
+      "id": "volunteer-3cf76a7a7c",
       "area": "HL",
-      "title": "[N3] (New) (YCK) ActiveSG Sports Fiesta: Play As One!",
+      "title": "[W3] (Jurong West) ActiveSG Sports Fiesta: Play As One!",
       "organiser": "Team Nila",
-      "location": "214 Ang Mo Kio Avenue 9 Yio Chu Kang Sports Hall Singapore 569780",
+      "location": "20 Jurong West Street 93 Jurong West Sports & Recreation Centre Singapore 648965",
       "startsAt": "2026-12-26T06:00:00.000Z",
       "endsAt": "2026-12-26T08:00:00.000Z",
       "spotsTotal": 30,
       "spotsTaken": 0,
       "signupClosesAt": "2026-12-25T15:59:00.000Z",
-      "description": "Support a sports fiesta designed to encourage families to participate in regular physical activity and sports.",
+      "description": "Join the ActiveSG Sports Fiesta to promote active living and encourage the community to participate in various sports and fitness activities.",
       "photoUrl": null,
       "contact": {
         "type": "website",
-        "value": "https://www.volunteer.gov.sg/volunteer/opportunity/details/?id=1491ae20-e4e7-f111-ac90-027d80ecb760"
+        "value": "https://www.volunteer.gov.sg/volunteer/opportunity/details/?id=61dde5b0-76b2-f111-ac8c-027d80ecb760"
       },
       "joined": false,
       "friendsGoing": [],
       "source": "volunteer",
-      "externalUrl": "https://www.volunteer.gov.sg/volunteer/opportunity/details/?id=1491ae20-e4e7-f111-ac90-027d80ecb760"
+      "externalUrl": "https://www.volunteer.gov.sg/volunteer/opportunity/details/?id=61dde5b0-76b2-f111-ac8c-027d80ecb760"
     },
     {
       "id": "nss-863bcaf8d0",
@@ -56,7 +56,7 @@
       "spotsTotal": 15,
       "spotsTaken": 0,
       "signupClosesAt": "2026-12-27T15:59:00.000Z",
-      "description": "Join a guided walk through HortPark to discover local biodiversity, including butterflies, birds, and various plants.",
+      "description": "Explore HortPark on a guided nature walk to discover local biodiversity and learn about urban green spaces.",
       "photoUrl": null,
       "contact": {
         "type": "website",
@@ -69,7 +69,7 @@
     },
     {
       "id": "volunteer-8a04b54cc7",
-      "area": "SL",
+      "area": "HL",
       "title": "[E4] Play-Ability Basketball (APSN Alumni) (Jan - Mar 2027)",
       "organiser": "Team Nila",
       "location": "3 Bedok North Street 2 ActiveSG Sport Park @ Bedok North Singapore 469643",
@@ -78,7 +78,7 @@
       "spotsTotal": 30,
       "spotsTaken": 0,
       "signupClosesAt": "2027-01-05T15:59:00.000Z",
-      "description": "Befriend persons with disabilities by participating in recreational basketball sessions to promote an active lifestyle.",
+      "description": "Befriend and play basketball with persons with disabilities to help them maintain an active and social lifestyle.",
       "photoUrl": null,
       "contact": {
         "type": "website",
@@ -88,6 +88,28 @@
       "friendsGoing": [],
       "source": "volunteer",
       "externalUrl": "https://www.volunteer.gov.sg/volunteer/opportunity/details/?id=5fd70aac-a8f4-f111-ac92-027d80ecb760"
+    },
+    {
+      "id": "volunteer-0da206c931",
+      "area": "SL",
+      "title": "National Pencak Silat Championship (NPSC) 2027",
+      "organiser": "Team Nila",
+      "location": "21 Jurong East St 31 Jurong East Sport Centre Singapore 609517 JESC Sport Hall",
+      "startsAt": "2027-01-08T09:30:00.000Z",
+      "endsAt": "2027-01-08T14:00:00.000Z",
+      "spotsTotal": 30,
+      "spotsTaken": 0,
+      "signupClosesAt": "2027-01-07T15:59:00.000Z",
+      "description": "Support the National Pencak Silat Championship by volunteering with Team Nila to assist in the smooth execution of this major sporting event.",
+      "photoUrl": null,
+      "contact": {
+        "type": "website",
+        "value": "https://www.volunteer.gov.sg/volunteer/opportunity/details/?id=7415497c-89e9-f111-ac90-027d80ecb760"
+      },
+      "joined": false,
+      "friendsGoing": [],
+      "source": "volunteer",
+      "externalUrl": "https://www.volunteer.gov.sg/volunteer/opportunity/details/?id=7415497c-89e9-f111-ac90-027d80ecb760"
     },
     {
       "id": "volunteer-ea580590ed",
@@ -100,7 +122,7 @@
       "spotsTotal": 30,
       "spotsTaken": 0,
       "signupClosesAt": "2027-01-08T15:59:00.000Z",
-      "description": "Support athletes with intellectual disabilities by providing in-pool assistance during their swimming training sessions.",
+      "description": "Support athletes with intellectual disabilities by providing assistance in the pool during their swimming sessions.",
       "photoUrl": null,
       "contact": {
         "type": "website",
@@ -122,7 +144,7 @@
       "spotsTotal": 30,
       "spotsTaken": 0,
       "signupClosesAt": "2027-01-08T15:59:00.000Z",
-      "description": "Learn about ecological connectivity and the complex relationship between urban development and the preservation of natural spaces.",
+      "description": "Learn about ecological connectivity and the importance of green spaces in Singapore through mapping and nature discussions.",
       "photoUrl": null,
       "contact": {
         "type": "website",
@@ -144,7 +166,7 @@
       "spotsTotal": 30,
       "spotsTaken": 0,
       "signupClosesAt": "2027-01-08T15:59:00.000Z",
-      "description": "Pack and distribute textbooks to students to ensure they have the necessary resources for the new academic year.",
+      "description": "Help pack and distribute textbooks to students to ensure they are prepared for the new academic year.",
       "photoUrl": null,
       "contact": {
         "type": "website",
@@ -166,7 +188,7 @@
       "spotsTotal": 30,
       "spotsTaken": 0,
       "signupClosesAt": "2027-01-08T15:59:00.000Z",
-      "description": "Help facilitate discussions and bonding activities for parents to connect and share experiences regarding child development.",
+      "description": "Facilitate parent discussions and bonding activities to help families in Bedok connect and share parenting experiences.",
       "photoUrl": null,
       "contact": {
         "type": "website",
@@ -179,7 +201,7 @@
     },
     {
       "id": "volunteer-14baa13529",
-      "area": "SL",
+      "area": "HL",
       "title": "[C4] Play-ability - Basketball (ASD) [Jan - Mar] 2027",
       "organiser": "Team Nila",
       "location": "41 Clementi Avenue 1 Nan Hua High School (Basketball Court) Singapore 129956",
@@ -188,7 +210,7 @@
       "spotsTotal": 30,
       "spotsTaken": 0,
       "signupClosesAt": "2027-01-08T15:59:00.000Z",
-      "description": "Engage persons with disabilities in a fun social setting by participating in recreational basketball sessions.",
+      "description": "Engage persons with disabilities in a recreational basketball programme to promote social interaction and physical activity.",
       "photoUrl": null,
       "contact": {
         "type": "website",
@@ -198,6 +220,28 @@
       "friendsGoing": [],
       "source": "volunteer",
       "externalUrl": "https://www.volunteer.gov.sg/volunteer/opportunity/details/?id=80a6e3ee-37ed-f111-ac92-027d80ecb760"
+    },
+    {
+      "id": "volunteer-c0ba6df9b8",
+      "area": "HL",
+      "title": "[E4] Play-Ability Tennis (ASD) (Jan - Mar 2027)",
+      "organiser": "Team Nila",
+      "location": "11 Bedok North Street 1 Heartbeat @ Bedok Singapore 469662 Tennis Centre (Level 7) - Court 5 & 6",
+      "startsAt": "2027-01-10T07:45:00.000Z",
+      "endsAt": "2027-01-10T10:15:00.000Z",
+      "spotsTotal": 30,
+      "spotsTaken": 0,
+      "signupClosesAt": "2027-01-09T15:59:00.000Z",
+      "description": "Join a recreational tennis programme as a befriender to support persons with disabilities in staying active.",
+      "photoUrl": null,
+      "contact": {
+        "type": "website",
+        "value": "https://www.volunteer.gov.sg/volunteer/opportunity/details/?id=bbc6a47c-3cf4-f111-ac92-027d80ecb760"
+      },
+      "joined": false,
+      "friendsGoing": [],
+      "source": "volunteer",
+      "externalUrl": "https://www.volunteer.gov.sg/volunteer/opportunity/details/?id=bbc6a47c-3cf4-f111-ac92-027d80ecb760"
     },
     {
       "id": "volunteer-b070f3aec4",
@@ -210,7 +254,7 @@
       "spotsTotal": 30,
       "spotsTaken": 0,
       "signupClosesAt": "2027-01-13T15:59:00.000Z",
-      "description": "Assist with the operational requirements of hosting an international fencing world cup event in Singapore.",
+      "description": "Support the operations of the international Senior Women’s Foil World Cup as a volunteer event assistant.",
       "photoUrl": null,
       "contact": {
         "type": "website",
@@ -232,7 +276,7 @@
       "spotsTotal": 30,
       "spotsTaken": 0,
       "signupClosesAt": "2027-01-14T15:59:00.000Z",
-      "description": "Provide operational support for a youth beach volleyball series aimed at promoting the sport and developing talent.",
+      "description": "Assist with the operational requirements of the National Beach Youth Series to support youth volleyball development.",
       "photoUrl": null,
       "contact": {
         "type": "website",
@@ -267,7 +311,7 @@
     },
     {
       "id": "volunteer-137f022784",
-      "area": "CL",
+      "area": "SL",
       "title": "[Bukit Merah / Kreta Ayer] Mega Triple P",
       "organiser": "Families for Life",
       "location": "2 Telok Blangah Way SAFRA Mount Faber Singapore 098803",
@@ -276,7 +320,7 @@
       "spotsTotal": 30,
       "spotsTaken": 0,
       "signupClosesAt": "2027-01-15T15:59:00.000Z",
-      "description": "Support a parenting programme by helping with event logistics, registration, and facilitating activities for children.",
+      "description": "Assist with event logistics and facilitate activities for children and families during a community parenting programme.",
       "photoUrl": null,
       "contact": {
         "type": "website",
@@ -298,7 +342,7 @@
       "spotsTotal": 30,
       "spotsTaken": 0,
       "signupClosesAt": "2027-01-15T15:59:00.000Z",
-      "description": "Provide in-pool support and assistance to athletes with intellectual disabilities during their swimming training sessions.",
+      "description": "Provide in-pool support to athletes with intellectual disabilities during their swimming training sessions.",
       "photoUrl": null,
       "contact": {
         "type": "website",
@@ -320,7 +364,7 @@
       "spotsTotal": 30,
       "spotsTaken": 0,
       "signupClosesAt": "2027-01-15T15:59:00.000Z",
-      "description": "Assist athletes with intellectual disabilities in the pool during their swimming outreach programme sessions.",
+      "description": "Assist athletes with intellectual disabilities in the pool during their swimming outreach programme.",
       "photoUrl": null,
       "contact": {
         "type": "website",
@@ -342,7 +386,7 @@
       "spotsTotal": 20,
       "spotsTaken": 0,
       "signupClosesAt": "2027-01-10T15:59:00.000Z",
-      "description": "Participate in a workshop to study plant morphology and create art using traditional Indian folk techniques.",
+      "description": "Participate in a workshop to learn about plant morphology and create art using traditional Indian folk techniques.",
       "photoUrl": null,
       "contact": {
         "type": "website",
@@ -364,7 +408,7 @@
       "spotsTotal": 30,
       "spotsTaken": 0,
       "signupClosesAt": "2027-01-18T15:59:00.000Z",
-      "description": "Volunteer at community hospitals to provide support and engagement for patients, helping to improve their hospital experience.",
+      "description": "Volunteer as a ward support assistant to engage with and provide meaningful support to patients in community hospitals.",
       "photoUrl": null,
       "contact": {
         "type": "website",
@@ -386,7 +430,7 @@
       "spotsTotal": 30,
       "spotsTaken": 0,
       "signupClosesAt": "2027-01-20T15:59:00.000Z",
-      "description": "Guide patients with limited mobility to their hospital appointments and provide wheelchair assistance to ensure timely care.",
+      "description": "Guide patients with limited mobility to their hospital appointments and provide companionship to ensure they receive timely care.",
       "photoUrl": null,
       "contact": {
         "type": "website",
@@ -399,7 +443,7 @@
     },
     {
       "id": "volunteer-4ff86d4b12",
-      "area": "CL",
+      "area": "SL",
       "title": "[Woodlands] Parent-Child Experiential Learning",
       "organiser": "Families for Life",
       "location": "61 Woodlands Avenue 1 Si Ling Primary School Singapore 739067",
@@ -408,7 +452,7 @@
       "spotsTotal": 30,
       "spotsTaken": 0,
       "signupClosesAt": "2027-01-21T15:59:00.000Z",
-      "description": "Help facilitate an experiential learning event for parents and children to bond and create memories at school.",
+      "description": "Support a parent-child experiential learning event at a primary school by assisting with registration and station management.",
       "photoUrl": null,
       "contact": {
         "type": "website",
@@ -430,7 +474,7 @@
       "spotsTotal": 20,
       "spotsTaken": 0,
       "signupClosesAt": "2027-01-17T15:59:00.000Z",
-      "description": "Take a leisurely walk through Rifle Range Nature Park to learn about and observe various plant species.",
+      "description": "Join a leisurely botanising walk through Rifle Range Nature Park to learn about local plant life.",
       "photoUrl": null,
       "contact": {
         "type": "website",
@@ -443,7 +487,7 @@
     },
     {
       "id": "volunteer-0efdd6ed12",
-      "area": "CL",
+      "area": "SL",
       "title": "Event Champ for PowerUP Playtime (Jan 2027)",
       "organiser": "KidSTART Singapore Ltd",
       "location": "2 Yishun Walk HomeTeam NS Khatib Singapore 767944",
@@ -452,7 +496,7 @@
       "spotsTotal": 30,
       "spotsTaken": 0,
       "signupClosesAt": "2027-01-22T15:59:00.000Z",
-      "description": "Support event operations by managing registration, ushering, and engaging families at various activity stations.",
+      "description": "Support family engagement activities by managing registration, stroller parking, and ushering duties at a community event.",
       "photoUrl": null,
       "contact": {
         "type": "website",
@@ -474,7 +518,7 @@
       "spotsTotal": 30,
       "spotsTaken": 0,
       "signupClosesAt": "2027-01-28T15:59:00.000Z",
-      "description": "Assist with the operational requirements of the President's Cup Pencak Silat martial arts competition.",
+      "description": "Provide operational support for the President's Cup Pencak Silat tournament.",
       "photoUrl": null,
       "contact": {
         "type": "website",
@@ -496,7 +540,7 @@
       "spotsTotal": 15,
       "spotsTaken": 0,
       "signupClosesAt": "2027-01-24T15:59:00.000Z",
-      "description": "Learn to spot and photograph nocturnal insects in their natural environment during this beginner-friendly night photography session.",
+      "description": "Learn to spot and photograph insects at night during this beginner-friendly outdoor macrophotography session at Bukit Batok Nature Park.",
       "photoUrl": null,
       "contact": {
         "type": "website",
@@ -518,7 +562,7 @@
       "spotsTotal": 30,
       "spotsTaken": 0,
       "signupClosesAt": "2027-01-30T15:59:00.000Z",
-      "description": "Perform landscape maintenance tasks like weeding and planting to help care for the park's greenery.",
+      "description": "Participate in landscape maintenance at Pasir Ris Park by learning and applying basic gardening skills like weeding and planting.",
       "photoUrl": null,
       "contact": {
         "type": "website",
@@ -540,7 +584,7 @@
       "spotsTotal": 30,
       "spotsTaken": 0,
       "signupClosesAt": "2027-02-26T15:59:00.000Z",
-      "description": "Showcase your dance talents by performing various genres alongside the SPF Band to complement their musical productions.",
+      "description": "Showcase your talent by performing as a dancer alongside the SPF Band in various genres to entertain and engage the public.",
       "photoUrl": null,
       "contact": {
         "type": "website",
@@ -562,7 +606,7 @@
       "spotsTotal": 30,
       "spotsTaken": 0,
       "signupClosesAt": "2027-02-26T15:59:00.000Z",
-      "description": "Engage audiences by serving as an actor or emcee to support the SPF Band's live performances and video productions.",
+      "description": "Take on the role of an actor or emcee to complement SPF Band performances and video productions through engaging stage presence.",
       "photoUrl": null,
       "contact": {
         "type": "website",
@@ -584,7 +628,7 @@
       "spotsTotal": 30,
       "spotsTaken": 0,
       "signupClosesAt": "2027-03-30T15:59:00.000Z",
-      "description": "Write engaging stories for preschoolers to raise awareness about policing work and crime prevention.",
+      "description": "Develop engaging stories for preschoolers to raise awareness about crime prevention and policing work.",
       "photoUrl": null,
       "contact": {
         "type": "website",
@@ -606,7 +650,7 @@
       "spotsTotal": 30,
       "spotsTaken": 0,
       "signupClosesAt": "2027-04-29T15:59:00.000Z",
-      "description": "Provide essential technical support for the SPF Band by assisting with stage management, lighting, videography, or music editing.",
+      "description": "Provide essential technical support for the SPF Band by assisting with lighting, stage management, music editing, or videography for their performances.",
       "photoUrl": null,
       "contact": {
         "type": "website",
@@ -628,7 +672,7 @@
       "spotsTotal": 30,
       "spotsTaken": 0,
       "signupClosesAt": "2027-04-29T15:59:00.000Z",
-      "description": "Share your vocal talents by performing diverse musical genres as a soloist or group member with the SPF Band.",
+      "description": "Perform as a vocalist with the SPF Band or its ensembles, showcasing your musical skills across various genres to the public.",
       "photoUrl": null,
       "contact": {
         "type": "website",
